@@ -8885,7 +8885,7 @@
   },
   {
    "gluon_name": "gl.inet-gl-e750",
-   "modell": "GL.iNet GL-E750 (broken)",
+   "modell": "GL.iNet GL-E750",
    "anzeige": "",
    "target": "ath79-nand",
    "gluon_broken": true,
@@ -21175,7 +21175,7 @@
   },
   {
    "gluon_name": "netgear-wndr3700-v5",
-   "modell": "NETGEAR WNDR3700 v5 (Gluon: broken, \"untested\")",
+   "modell": "NETGEAR WNDR3700 v5",
    "anzeige": "",
    "target": "ramips-mt7621",
    "gluon_broken": true,
