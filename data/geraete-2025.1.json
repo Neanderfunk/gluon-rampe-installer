@@ -8910,24 +8910,24 @@
    "adressen": "Rechner fest 192.168.1.2, Netzmaske 255.255.255.0; Gerät http://192.168.1.1 [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
    "programm": "Browser; VPN/Proxy (auch Tailscale/ZeroTier) aus [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
    "zugang": "",
-   "datei": "OpenWrt-factory.img als Zwischenschritt, Gluon baut kein factory.img [abgeleitet]",
+   "datei": "Gluon-factory.img über die U-Boot-Weboberfläche [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]",
    "seriell": "nein",
    "gehaeuse": "nein",
    "level_merkmale": {
     "werkzeug": "taste-web",
     "image": "-",
-    "zwischenfirmware": "ja",
+    "zwischenfirmware": "nein",
     "dhcp": "nein",
     "gehaeuse_oeffnen": "-",
     "l8": "nein"
    },
    "risiko": "normal",
    "level_grund": "",
-   "werkzeug": "GL.iNet-U-Boot-Web, OpenWrt-factory.img als Zwischenschritt [abgeleitet]",
+   "werkzeug": "GL.iNet-U-Boot-Web",
    "verwechslung": "",
    "stock_bedingung": "",
    "initramfs": "[initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-initramfs-kernel.bin) (Liste)",
-   "factory": "kein Gluon-factory; OpenWrt: [squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img)",
+   "factory": "Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-gl.inet-gl-e750.img) [geprüft: Downloader 09.12.2026]",
    "stock_teile": "keine",
    "ram": "128 MB [Commit]",
    "dauer": "etwa 3 Minuten warten, währenddessen nicht Strom ziehen [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
@@ -8942,14 +8942,10 @@
    "erprobt": {},
    "werte": {
     "weg": "uboot",
+    "uboot_datei": "factory",
     "taste": "Halte die Reset-Taste gedrückt und schalte den Router ein.",
     "led_uboot": "Auf dem Display steht erst „Booting“, dann „Reset Counting 1 to 4“, dann „Please Open Web 192.168.1.1“: Jetzt loslassen.",
-    "zwischen_datei": "openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img",
-    "zwischen_url": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img",
-    "sicherheit": "quelle",
-    "rampe_url": "https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-gl.inet-gl-e750-factory.img",
-    "rampe_datei": "gluon-rampe-20261115-gl.inet-gl-e750-factory.img",
-    "rampe_weg": "Lade in Schritt 5 im Notfall-Modus statt der OpenWrt-Datei die RAMpe hoch."
+    "sicherheit": "quelle"
    }
   },
   {
@@ -8979,24 +8975,24 @@
    "adressen": "Rechner fest 192.168.1.2, Netzmaske 255.255.255.0; Gerät http://192.168.1.1 [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
    "programm": "Browser; VPN/Proxy (auch Tailscale/ZeroTier) aus [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
    "zugang": "",
-   "datei": "factory-Image auf der Rescue-Seite [geprüft: Commit]; Gluon baut kein factory.img -> OpenWrt-factory.img als Zwischenschritt [abgeleitet]",
+   "datei": "Gluon-factory.img über die U-Boot-Weboberfläche [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]",
    "seriell": "nein",
    "gehaeuse": "nein",
    "level_merkmale": {
     "werkzeug": "taste-web",
     "image": "-",
-    "zwischenfirmware": "ja",
+    "zwischenfirmware": "nein",
     "dhcp": "nein",
     "gehaeuse_oeffnen": "-",
     "l8": "nein"
    },
    "risiko": "normal",
    "level_grund": "",
-   "werkzeug": "GL.iNet-U-Boot-Web, OpenWrt-factory.img als Zwischenschritt [abgeleitet]",
+   "werkzeug": "GL.iNet-U-Boot-Web",
    "verwechslung": "",
    "stock_bedingung": "",
    "initramfs": "[initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-initramfs-kernel.bin) (Liste)",
-   "factory": "kein Gluon-factory; OpenWrt: [squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img) (HEAD 200)",
+   "factory": "Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-gl.inet-gl-xe300.img) [geprüft: Downloader 09.12.2026]",
    "stock_teile": "keine",
    "ram": "128 MB [Commit]",
    "dauer": "etwa 3 Minuten warten, währenddessen nicht Strom ziehen [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]",
@@ -9011,14 +9007,10 @@
    "erprobt": {},
    "werte": {
     "weg": "uboot",
+    "uboot_datei": "factory",
     "taste": "Drück die Reset-Taste und die Power-Taste gleichzeitig und halte beide, bis die LAN-LED 5-mal geblinkt hat. Dann beide loslassen.",
     "led_uboot": "Bleibt die WLAN-LED an, ist der Notfall-Modus erreicht.",
-    "zwischen_datei": "openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img",
-    "zwischen_url": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img",
-    "sicherheit": "quelle",
-    "rampe_url": "https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-gl.inet-gl-xe300-factory.img",
-    "rampe_datei": "gluon-rampe-20261115-gl.inet-gl-xe300-factory.img",
-    "rampe_weg": "Lade in Schritt 5 im Notfall-Modus statt der OpenWrt-Datei die RAMpe hoch."
+    "sicherheit": "quelle"
    }
   },
   {
@@ -21209,7 +21201,7 @@
    "adressen": "nmrpflash vergibt die IPs selbst (10.164.183.252/253) [geprüft: nmrpflash-README]",
    "programm": "nmrpflash (Linux, macOS, Windows mit Npcap im 'WinPcap Compatibility'-Modus), Rechte zum Rohzugriff aufs Netz; Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]",
    "zugang": "",
-   "datei": "Datei laut Bestand: OpenWrt-factory.img per nmrpflash, danach Gluon-sysupgrade [geprüft: Commit 2fdd02c 'factory image ... can be flashed using nmrpflash']; die allgemeine nmrpflash-Vorlage nennt Gluon-factory (.img/.chk)",
+   "datei": "Gluon-factory.img per nmrpflash [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]",
    "seriell": "nein",
    "gehaeuse": "nein",
    "level_merkmale": {
@@ -21226,7 +21218,7 @@
    "verwechslung": "Nur WNDR3700 v5 (MT7621); WNDR3700 v1 bis v4 sind ganz andere Geräte (anderer Chip) mit eigenen Images: Typenschild auf 'v5' prüfen [abgeleitet: Commit cb049e7 nennt MT7621S für v5]",
    "stock_bedingung": "",
    "initramfs": "[initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-initramfs-kernel.bin) (200)",
-   "factory": "[squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img) (200)",
+   "factory": "Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-netgear-wndr3700-v5.img) [geprüft: Downloader 09.12.2026]",
    "stock_teile": "-",
    "ram": "128 MB",
    "dauer": "nach dem Upload schreibt das Gerät; meist wenige Minuten, Berichte bis 15 Minuten und mehr; erst nach 'Reboot your device now.' Strom ziehen [geprüft: nmrpflash-README]",
@@ -21240,12 +21232,7 @@
    "anleitung": "anleitungen/de/netgear-wndr3700-v5.md",
    "erprobt": {},
    "werte": {
-    "zwischen_datei": "openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img",
-    "zwischen_url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img",
-    "sicherheit": "quelle",
-    "rampe_url": "https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-netgear-wndr3700-v5-factory.img",
-    "rampe_datei": "gluon-rampe-20261115-netgear-wndr3700-v5-factory.img",
-    "rampe_weg": "Benenne die RAMpe in firmware.img um und schick sie in Schritt 4 mit nmrpflash statt der OpenWrt-Datei."
+    "sicherheit": "quelle"
    }
   },
   {
