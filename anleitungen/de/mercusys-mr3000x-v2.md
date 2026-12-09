@@ -12,7 +12,7 @@ status: erprobt
 erprobt_am: 2026-11-24
 erprobt_mit: Gluon 2025.1 (26112316bro), factory-Image über die Mercusys-Oberfläche (Lokales Upgrade)
 grundlagen: [browser-not-found, router-antwortet-nicht]
-daten_stand: 17ca872ed
+daten_stand: 2b0ad5c9d
 vorlage_stand: ae4d4370f
 ---
 

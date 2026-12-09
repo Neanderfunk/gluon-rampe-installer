@@ -9,9 +9,8 @@ level: L5
 level_text: Besondere Programme
 risiko: normal
 status: ungeprüft
-rampe_image: gluon-rampe-20261115-netgear-wndr3700-v5-factory.img
-grundlagen: [browser-https, browser-not-found, nmrpflash, router-antwortet-nicht]
-daten_stand: 17ca872ed
+grundlagen: [browser-not-found, nmrpflash, router-antwortet-nicht]
+daten_stand: 2b0ad5c9d
 vorlage_stand: ae4d4370f
 ---
 
@@ -33,14 +32,8 @@ dann, wenn die Netgear-Oberfläche fremde Firmware nicht annimmt.
 - das Gerät mit Netzteil, einen
   Rechner mit Netzwerkanschluss und ein Netzwerkkabel
 - das Programm nmrpflash ([nmrpflash benutzen](grundlagen/nmrpflash.md))
-- die RAMpe für den NETGEAR WNDR3700 v5:
-  [gluon-rampe-20261115-netgear-wndr3700-v5-factory.img](https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-netgear-wndr3700-v5-factory.img). Die
-  Freifunk-Firmware gibt es für dieses Gerät nicht in der Form, die nmrpflash
-  schickt; deshalb kommt erst die **Gluon-RAMpe** drauf, eine kleine
-  Firmware, die nur eins kann: die Freifunk-Firmware deiner Community
-  annehmen.
 - die Freifunk-Firmware deiner Community für den NETGEAR WNDR3700 v5, und zwar das
-  **sysupgrade**-Image
+  **factory**-Image
 
 ## Vorher prüfen
 
@@ -52,8 +45,8 @@ Die Freifunk-Firmware für den WNDR3700 v5 gilt bei Gluon als ungetestet.
 ## Schritte
 
 1. **nmrpflash bereitlegen.** Lade nmrpflash herunter und richte es ein, wie
-   unter [nmrpflash benutzen](grundlagen/nmrpflash.md) beschrieben. Leg die RAMpe-Datei
-   in denselben Ordner und benenne sie in `firmware.img` um.
+   unter [nmrpflash benutzen](grundlagen/nmrpflash.md) beschrieben. Leg das factory-Image
+   in denselben Ordner und benenne es in `firmware.img` um.
 
 2. **Verbinden.** Das Gerät ist **aus**. Steck das Kabel vom Rechner an die LAN-Buchse (bei
    Netgear oft blau; bei mehreren die mit "1"). Schalte die
@@ -83,41 +76,12 @@ Die Freifunk-Firmware für den WNDR3700 v5 gilt bei Gluon als ungetestet.
 
 7. **Neu starten.** Schalte das Gerät aus und wieder ein.
 
-8. **Rechner umstellen.** Nach dem Neustart läuft die RAMpe. Stell den
-   Rechner auf "automatisch".
-
-9. **Die RAMpe-Seite öffnen.** Öffne `http://192.168.1.1`. Die RAMpe
-    leitet von selbst auf ihre Seite "Firmware aktualisieren" weiter. Kommt
-    stattdessen "Not Found", hat sich der Browser eine Weiterleitung von
-    früher gemerkt, siehe [Der Browser zeigt "Not Found"](grundlagen/browser-not-found.md).
-    Kommt gar nichts, siehe [Die Router-Seite antwortet nicht](grundlagen/router-antwortet-nicht.md).
-    Zeigt der Browser eine Warnung vor einem unsicheren Zertifikat, hat er
-    von sich aus `https://` vor die Adresse gesetzt, siehe
-    [Browser macht https daraus](grundlagen/browser-https.md).
-    Die RAMpe bleibt auf dem Router, bis die Freifunk-Firmware sie ersetzt.
-    Startet der Router zwischendurch neu, ist das harmlos: Seite einfach
-    wieder aufrufen.
-
-    ![Die Seite der RAMpe: "Firmware aktualisieren" mit Feld für die Datei und Knopf "Datei hochladen"](../bilder/allgemein/rampe-seite.png)
-
-10. **Freifunk-Firmware hochladen.** Wähl das **sysupgrade**-Image
-    deiner Community aus und klick "Datei hochladen". Die RAMpe zeigt die
-    Prüfsumme (SHA256) der Datei. Vergleich sie mit der Prüfsumme, die deine
-    Community zur Datei angibt. Stimmt sie, klick "Fortfahren".
-
-    ![Die RAMpe zeigt Prüfsumme und Größe der Datei, darunter "Abbrechen" und "Fortfahren"](../bilder/allgemein/rampe-pruefsumme.png)
-
-    Danach erscheint der Hinweis, dass die Firmware jetzt geschrieben wird.
-    Jetzt den Strom nicht unterbrechen.
-
-    ![Hinweis der RAMpe: Die Firmware wird jetzt aktualisiert, Stromversorgung nicht unterbrechen](../bilder/allgemein/rampe-flash-laeuft.png)
-
-11. **Fertig.** Nach einigen Minuten startet die Freifunk-Firmware deiner
-    Community: je nach Community zuerst mit einer Einrichtungsseite unter
-    `http://192.168.1.1` oder gleich im Betrieb.
-    Antwortet dort nichts, siehe [Die Router-Seite antwortet
-    nicht](grundlagen/router-antwortet-nicht.md); kommt "Not Found", siehe
-    [Der Browser zeigt "Not Found"](grundlagen/browser-not-found.md).
+8. **Fertig.** Danach startet die Freifunk-Firmware deiner Community: je nach
+   Community zuerst mit einer Einrichtungsseite unter `http://192.168.1.1`
+   oder gleich im Betrieb.
+   Antwortet dort nichts, siehe [Die Router-Seite antwortet
+   nicht](grundlagen/router-antwortet-nicht.md); kommt "Not Found", siehe
+   [Der Browser zeigt "Not Found"](grundlagen/browser-not-found.md).
 
 ## Woran du erkennst, dass es geklappt hat
 
@@ -132,12 +96,3 @@ Die Freifunk-Firmware für den WNDR3700 v5 gilt bei Gluon als ungetestet.
   probieren.
 - **"Timeout while waiting for ACK(0)/OACK."** Meist die Firewall am Rechner.
 - Weitere Meldungen erklärt [nmrpflash benutzen](grundlagen/nmrpflash.md).
-
-## Anderer Weg: über OpenWrt
-
-Statt der RAMpe schickt nmrpflash auch OpenWrt:
-[openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img), ebenfalls in `firmware.img`
-umbenennen. Nach dem Neustart läuft OpenWrt: Rechner auf "automatisch",
-`http://192.168.1.1` öffnen, anmelden (Passwort-Feld leer), **System →
-Backup / Flash Firmware**, "Flash image…", das Freifunk-sysupgrade-Image
-wählen, **den Haken bei "Keep settings" entfernen** und **Continue**.

@@ -10,7 +10,7 @@ level_text: Network-Tools
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, image-schreiben, router-antwortet-nicht]
-daten_stand: 17ca872ed
+daten_stand: 2b0ad5c9d
 vorlage_stand: ae4d4370f
 ---
 

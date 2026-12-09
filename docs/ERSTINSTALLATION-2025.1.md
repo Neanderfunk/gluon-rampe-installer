@@ -4428,14 +4428,14 @@ GL.iNet GL-E750 (broken) · ath79-nand · K2
 - **Anschluss:** Rechner per Kabel an einen LAN-Port, alle anderen Ports frei [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
 - **Adressen:** Rechner fest 192.168.1.2, Netzmaske 255.255.255.0; Gerät http://192.168.1.1 [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
 - **Programm:** Browser; VPN/Proxy (auch Tailscale/ZeroTier) aus [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
-- **Datei:** OpenWrt-factory.img als Zwischenschritt, Gluon baut kein factory.img [abgeleitet]
+- **Datei:** Gluon-factory.img über die U-Boot-Weboberfläche [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = taste-web; image = -; zwischenfirmware = ja; dhcp = nein; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = taste-web; image = -; zwischenfirmware = nein; dhcp = nein; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
-- **Werkzeug/Spezial:** GL.iNet-U-Boot-Web, OpenWrt-factory.img als Zwischenschritt [abgeleitet]
+- **Werkzeug/Spezial:** GL.iNet-U-Boot-Web
 - **initramfs-Link:** [initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-initramfs-kernel.bin) (Liste)
-- **Factory-/Stock-Image-Link:** kein Gluon-factory; OpenWrt: [squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img)
+- **Factory-/Stock-Image-Link:** Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-gl.inet-gl-e750.img) [geprüft: Downloader 09.12.2026]
 - **Stock-Teile:** keine
 - **RAM:** 128 MB [Commit]
 - **Dauer:** etwa 3 Minuten warten, währenddessen nicht Strom ziehen [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
@@ -4443,7 +4443,7 @@ GL.iNet GL-E750 (broken) · ath79-nand · K2
 - **Gluon-RAMpe-Rezept:** devices/gl.inet-gl-e750.sh: `-factory.img` (Kernel + UBI), broken = false für diesen Bau; Trockenlauf gegen Gluon v2025.1.3 ok (14.10.2026), Bau in der zweiten Welle, ungetestet
 - **Quelle (OpenWrt-Commit):** 68ac3f2cddab8422d7de0ce1a78d23edf29012e7 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/gl.inet-gl-e750.md
-- **Werte für die Anleitung:** weg = uboot; taste = Halte die Reset-Taste gedrückt und schalte den Router ein.; led_uboot = Auf dem Display steht erst „Booting“, dann „Reset Counting 1 to 4“, dann „Please Open Web 192.168.1.1“: Jetzt loslassen.; zwischen_datei = openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img; zwischen_url = https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-e750-squashfs-factory.img; sicherheit = quelle; rampe_url = https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-gl.inet-gl-e750-factory.img; rampe_datei = gluon-rampe-20261115-gl.inet-gl-e750-factory.img; rampe_weg = Lade in Schritt 5 im Notfall-Modus statt der OpenWrt-Datei die RAMpe hoch.
+- **Werte für die Anleitung:** weg = uboot; uboot_datei = factory; taste = Halte die Reset-Taste gedrückt und schalte den Router ein.; led_uboot = Auf dem Display steht erst „Booting“, dann „Reset Counting 1 to 4“, dann „Please Open Web 192.168.1.1“: Jetzt loslassen.; sicherheit = quelle
 
 #### gl.inet-gl-xe300
 
@@ -4465,14 +4465,14 @@ GL.iNet GL-XE300 · ath79-nand · K2
 - **Anschluss:** Rechner per Kabel an einen LAN-Port, alle anderen Ports frei [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
 - **Adressen:** Rechner fest 192.168.1.2, Netzmaske 255.255.255.0; Gerät http://192.168.1.1 [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
 - **Programm:** Browser; VPN/Proxy (auch Tailscale/ZeroTier) aus [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
-- **Datei:** factory-Image auf der Rescue-Seite [geprüft: Commit]; Gluon baut kein factory.img -> OpenWrt-factory.img als Zwischenschritt [abgeleitet]
+- **Datei:** Gluon-factory.img über die U-Boot-Weboberfläche [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = taste-web; image = -; zwischenfirmware = ja; dhcp = nein; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = taste-web; image = -; zwischenfirmware = nein; dhcp = nein; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
-- **Werkzeug/Spezial:** GL.iNet-U-Boot-Web, OpenWrt-factory.img als Zwischenschritt [abgeleitet]
+- **Werkzeug/Spezial:** GL.iNet-U-Boot-Web
 - **initramfs-Link:** [initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-initramfs-kernel.bin) (Liste)
-- **Factory-/Stock-Image-Link:** kein Gluon-factory; OpenWrt: [squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img) (HEAD 200)
+- **Factory-/Stock-Image-Link:** Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-gl.inet-gl-xe300.img) [geprüft: Downloader 09.12.2026]
 - **Stock-Teile:** keine
 - **RAM:** 128 MB [Commit]
 - **Dauer:** etwa 3 Minuten warten, währenddessen nicht Strom ziehen [geprüft: GL.iNet-Doku debrick (docs.gl-inet.com/router/en/4/faq/debrick, Stand 12.08.2026)]
@@ -4481,7 +4481,7 @@ GL.iNet GL-XE300 · ath79-nand · K2
 - **Gluon-RAMpe-Rezept:** devices/gl.inet-gl-xe300.sh: `-factory.img` (Kernel + UBI); Trockenlauf gegen Gluon v2025.1.3 ok (14.10.2026), Bau in der zweiten Welle, ungetestet
 - **Quelle (OpenWrt-Commit):** af8a059bb41dd7afee49ce9a5d52e9a8e010bbd8 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/gl.inet-gl-xe300.md
-- **Werte für die Anleitung:** weg = uboot; taste = Drück die Reset-Taste und die Power-Taste gleichzeitig und halte beide, bis die LAN-LED 5-mal geblinkt hat. Dann beide loslassen.; led_uboot = Bleibt die WLAN-LED an, ist der Notfall-Modus erreicht.; zwischen_datei = openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img; zwischen_url = https://downloads.openwrt.org/releases/24.10.8/targets/ath79/nand/openwrt-24.10.8-ath79-nand-glinet_gl-xe300-squashfs-factory.img; sicherheit = quelle; rampe_url = https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-gl.inet-gl-xe300-factory.img; rampe_datei = gluon-rampe-20261115-gl.inet-gl-xe300-factory.img; rampe_weg = Lade in Schritt 5 im Notfall-Modus statt der OpenWrt-Datei die RAMpe hoch.
+- **Werte für die Anleitung:** weg = uboot; uboot_datei = factory; taste = Drück die Reset-Taste und die Power-Taste gleichzeitig und halte beide, bis die LAN-LED 5-mal geblinkt hat. Dann beide loslassen.; led_uboot = Bleibt die WLAN-LED an, ist der Notfall-Modus erreicht.; sicherheit = quelle
 
 #### gl.inet-gl-ap1300
 
@@ -9018,7 +9018,7 @@ NETGEAR WNDR3700 v5 (Gluon: broken, "untested") · ramips-mt7621 · K0+
 - **Anschluss:** LAN-Kabel direkt vom Rechner an den LAN-Port (oft blau, bei mehreren den mit '1') [geprüft: nmrpflash-README]
 - **Adressen:** nmrpflash vergibt die IPs selbst (10.164.183.252/253) [geprüft: nmrpflash-README]
 - **Programm:** nmrpflash (Linux, macOS, Windows mit Npcap im 'WinPcap Compatibility'-Modus), Rechte zum Rohzugriff aufs Netz; Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]
-- **Datei:** Datei laut Bestand: OpenWrt-factory.img per nmrpflash, danach Gluon-sysupgrade [geprüft: Commit 2fdd02c 'factory image ... can be flashed using nmrpflash']; die allgemeine nmrpflash-Vorlage nennt Gluon-factory (.img/.chk)
+- **Datei:** Gluon-factory.img per nmrpflash [geprüft: Downloader 09.12.2026; Weg ohne Gerätetest, Entscheidung adorfer 25.11.2026]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
 - **Level-Merkmale (scripts/level.py):** werkzeug = programm; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
@@ -9026,7 +9026,7 @@ NETGEAR WNDR3700 v5 (Gluon: broken, "untested") · ramips-mt7621 · K0+
 - **Werkzeug/Spezial:** nmrpflash
 - **Typenschild/Verwechslung:** Nur WNDR3700 v5 (MT7621); WNDR3700 v1 bis v4 sind ganz andere Geräte (anderer Chip) mit eigenen Images: Typenschild auf 'v5' prüfen [abgeleitet: Commit cb049e7 nennt MT7621S für v5]
 - **initramfs-Link:** [initramfs-kernel.bin](https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-initramfs-kernel.bin) (200)
-- **Factory-/Stock-Image-Link:** [squashfs-factory.img](https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img) (200)
+- **Factory-/Stock-Image-Link:** Gluon-factory.img ab stable 26120519sta (gluon-ffnef-26120519sta-netgear-wndr3700-v5.img) [geprüft: Downloader 09.12.2026]
 - **Stock-Teile:** -
 - **RAM:** 128 MB
 - **Dauer:** nach dem Upload schreibt das Gerät; meist wenige Minuten, Berichte bis 15 Minuten und mehr; erst nach 'Reboot your device now.' Strom ziehen [geprüft: nmrpflash-README]
@@ -9034,7 +9034,7 @@ NETGEAR WNDR3700 v5 (Gluon: broken, "untested") · ramips-mt7621 · K0+
 - **Gluon-RAMpe-Rezept:** devices/netgear-wndr3700-v5.sh: `-factory.img` (Sercomm), broken = false für diesen Bau; Trockenlauf gegen Gluon v2025.1.3 ok (14.10.2026), Bau in der zweiten Welle, ungetestet
 - **Quelle (OpenWrt-Commit):** cb049e71cdc08e17f664403a0ef970c480ae5c4a + 2fdd02cc7c3516c2cce2ace2c7b539e0821ecbe8 (factory-Image)
 - **Detail-Anleitung:** anleitungen/de/netgear-wndr3700-v5.md
-- **Werte für die Anleitung:** zwischen_datei = openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img; zwischen_url = https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-netgear_wndr3700-v5-squashfs-factory.img; sicherheit = quelle; rampe_url = https://firmware.neanderfunk.de/other/Gluon-Installer-RAMpe/gluon-rampe-20261115-netgear-wndr3700-v5-factory.img; rampe_datei = gluon-rampe-20261115-netgear-wndr3700-v5-factory.img; rampe_weg = Benenne die RAMpe in firmware.img um und schick sie in Schritt 4 mit nmrpflash statt der OpenWrt-Datei.
+- **Werte für die Anleitung:** sicherheit = quelle
 
 #### netgear-r6020
 
