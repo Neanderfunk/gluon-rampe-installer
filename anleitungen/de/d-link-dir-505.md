@@ -10,7 +10,7 @@ level_text: Zwei Schritte im Browser
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, router-antwortet-nicht]
-daten_stand: 2b0ad5c9d
+daten_stand: 6879b2502
 vorlage_stand: 6eca9a4ce
 ---
 

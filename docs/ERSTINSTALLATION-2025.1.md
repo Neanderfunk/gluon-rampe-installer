@@ -348,7 +348,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [aerohive-hiveap-121](#aerohive-hiveap-121) | Aerohive HiveAP 121 | ath79-nand | K4 | offen | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client | ja | ? | teilweise | ja |  |
 | [gl.inet-gl-ar300m-nor](#gl.inet-gl-ar300m-nor) | GL.iNet GL-AR300M NOR | ath79-nand | K1d | L3 | normal | [`glinet`](#familie-glinet) | recovery-web | nein | nein | nein |  | [Anleitung](../anleitungen/de/gl.inet-gl-ar300m-nor.md) |
 | [gl.inet-gl-ar750s-nor](#gl.inet-gl-ar750s-nor) | GL.iNet GL-AR750S NOR | ath79-nand | K1d | L3 | normal | [`glinet`](#familie-glinet) | recovery-web | nein | nein | nein |  | [Anleitung](../anleitungen/de/gl.inet-gl-ar750s-nor.md) |
-| [gl.inet-gl-e750](#gl.inet-gl-e750) | GL.iNet GL-E750 (broken) | ath79-nand | K2 | L3 | normal | [`glinet`](#familie-glinet) | recovery-web | nein | nein | ja | ja | [Anleitung](../anleitungen/de/gl.inet-gl-e750.md) |
+| [gl.inet-gl-e750](#gl.inet-gl-e750) | GL.iNet GL-E750 | ath79-nand | K2 | L3 | normal | [`glinet`](#familie-glinet) | recovery-web | nein | nein | ja | ja | [Anleitung](../anleitungen/de/gl.inet-gl-e750.md) |
 | [gl.inet-gl-xe300](#gl.inet-gl-xe300) | GL.iNet GL-XE300 | ath79-nand | K2 | L3 | normal | [`glinet`](#familie-glinet) | recovery-web | nein | nein | ja | ja | [Anleitung](../anleitungen/de/gl.inet-gl-xe300.md) |
 | [netgear-wndr3700-v4](#netgear-wndr3700-v4) | NETGEAR WNDR3700 v4 | ath79-nand | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wndr3700-v4.md) |
 | [netgear-wndr4300](#netgear-wndr4300) | NETGEAR WNDR4300 | ath79-nand | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wndr4300.md) |
@@ -541,7 +541,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [netgear-r6260](#netgear-r6260) | NETGEAR R6260 | ramips-mt7621 | K0 | L0.1 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-r6260.md) |
 | [netgear-wac104](#netgear-wac104) | NETGEAR WAC104 | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wac104.md) |
 | [netgear-wax202](#netgear-wax202) | NETGEAR WAX202 | ramips-mt7621 | K0 | L0.1 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wax202.md); https://openwrt.org/toh/netgear/wax202#oem_easy_installation |
-| [netgear-wndr3700-v5](#netgear-wndr3700-v5) | NETGEAR WNDR3700 v5 (Gluon: broken, "untested") | ramips-mt7621 | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | ja | ja | [Anleitung](../anleitungen/de/netgear-wndr3700-v5.md) |
+| [netgear-wndr3700-v5](#netgear-wndr3700-v5) | NETGEAR WNDR3700 v5 | ramips-mt7621 | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | ja | ja | [Anleitung](../anleitungen/de/netgear-wndr3700-v5.md) |
 | [totolink-x5000r](#totolink-x5000r) | TOTOLINK X5000R | ramips-mt7621 | K1d | L1 | normal | [`sonderweg-totolink-x5000r`](#familie-sonderweg-totolink-x5000r) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/totolink-x5000r.md) |
 | [tp-link-archer-ax23-v1](#tp-link-archer-ax23-v1) | TP-Link Archer AX23 v1 (Gluon: broken) | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-ax23-v1.md) |
 | [tp-link-archer-c6-v3](#tp-link-archer-c6-v3) | TP-Link Archer C6 v3 (Gluon: broken) | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v3.md) |
@@ -4408,7 +4408,7 @@ GL.iNet GL-AR750S NOR · ath79-nand · K1d
 
 #### gl.inet-gl-e750
 
-GL.iNet GL-E750 (broken) · ath79-nand · K2
+GL.iNet GL-E750 · ath79-nand · K2
 
 - **Gluon führt es als broken:** ja
 - **Weg ab Werk:** Mit GL-Firmware 3.100 nur über den U-Boot (GL.iNet-Debrick-Anleitung), weil deren sysupgrade den größeren Kernel zerstört [geprüft]; Gluon baut kein factory.img, OpenWrt schon; Zwischenstufe OpenWrt 24.10.8-factory.img über den U-Boot [geprüft: OpenWrt 24.10.8 ath79/nand, Datei in sha256sums gelistet und per HEAD erreichbar, 15.10.2026]
@@ -8998,7 +8998,7 @@ NETGEAR WAX202 · ramips-mt7621 · K0
 
 #### netgear-wndr3700-v5
 
-NETGEAR WNDR3700 v5 (Gluon: broken, "untested") · ramips-mt7621 · K0+
+NETGEAR WNDR3700 v5 · ramips-mt7621 · K0+
 
 - **Gluon führt es als broken:** ja
 - **Weg ab Werk:** OpenWrt-factory.img per nmrpflash, danach Gluon-sysupgrade [geprüft]; Zwischenstufe OpenWrt 24.10.8-factory.img per nmrpflash [geprüft: OpenWrt 24.10.8 ramips/mt7621, factory.img in sha256sums gelistet und per HEAD erreichbar, 15.10.2026]

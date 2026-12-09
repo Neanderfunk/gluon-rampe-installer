@@ -1,6 +1,6 @@
 ---
 gluon_name: netgear-wndr3700-v5
-modell: "NETGEAR WNDR3700 v5 (Gluon: broken, \"untested\")"
+modell: NETGEAR WNDR3700 v5
 anzeige: NETGEAR WNDR3700 v5
 familie: netgear-nmrp
 gluon_broken: true
@@ -10,7 +10,7 @@ level_text: Besondere Programme
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, nmrpflash, router-antwortet-nicht]
-daten_stand: 2b0ad5c9d
+daten_stand: 6879b2502
 vorlage_stand: ae4d4370f
 ---
 
