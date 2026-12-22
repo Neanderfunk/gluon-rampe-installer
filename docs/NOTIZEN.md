@@ -558,3 +558,31 @@ auf Gluon-2025.1-Basis passt nicht in den 3-MB-Slot, den EdgeOS beschreibt
 - Ob sich das lohnt, entscheidet adorfer. Die Laienanleitung bleibt beim
   belegten Weg über OpenWrt 24.10; eine Abkürzung "Gluon-Image direkt als
   `/tmp/sysupgrade.img`" kommt dort nicht hinein (adorfer).
+
+### Zweiter Einstieg: altes Gluon-Factory-Image (22.12.2026, nur Quellen gelesen)
+
+Testfall: X-SFP mit `UBNT-ERX-GenericFactoryImage-v2.0__Gluon-v2020.1`
+(oszilloskop), im Config-Mode unter "Firmware aktualisieren". Diese Seite
+nimmt keines der heutigen Images an:
+
+- Sie ruft `sysupgrade -T` ohne Möglichkeit zu `-F`. OpenWrt 19.07 (Commit
+  aed6632d) vergleicht den Boardnamen (`ubnt-erx`, `ubnt-erx-sfp`) nur mit
+  `supported_devices` und verlangt auf ramips Metadaten. Images mit
+  `compat_version` ab 1.1 tragen dort nur einen Hinweistext, die echte Liste
+  steht in `new_supported_devices`. Das betrifft Gluon 2023.2 (1.1) und
+  2025.1 (2.0).
+- 2025.1 darf dort auch nicht mit Gewalt hinein: Kernel 3.180.232 Byte, Slot
+  3.145.728 Byte.
+
+Das Spezial-Image braucht für diesen Einstieg zusätzlich zum factory.tar eine
+sysupgrade-Fassung:
+
+- alte Basis (Gluon 2023.2, Kernel 2.825.490 Byte passt in den Slot),
+- Metadaten, in denen `supported_devices` die Boardnamen `ubnt-erx` bzw.
+  `ubnt-erx-sfp` wirklich nennt (`fwtool` kann sie am fertigen Image tauschen),
+- die Upload-Seite, die das hochgeladene 2025.1-Image (auch mit eigenen
+  SSH-Schlüsseln) an `erx-migrate.sh <image>` aus `neanderfunk-erx-migrate`
+  (Feed-Zweig v2023.2.x) gibt. Das Skript nimmt ein lokales Image und braucht
+  dann kein Internet; mit `KEIN_CONFIG=1` startet das neue System leer.
+
+Offen: Test am Gerät, vor allem der Schritt von 19.07 auf das Spezial-Image.
