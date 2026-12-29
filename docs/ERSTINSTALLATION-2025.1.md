@@ -140,36 +140,36 @@ fehlen die Felder noch.
 
 | Kat. | Geräte |
 |---|---:|
-| K0 | 121 |
-| K0+ | 26 |
-| K1 | 26 |
-| K1d | 101 |
+| K0 | 127 |
+| K0+ | 30 |
+| K1 | 27 |
+| K1d | 102 |
 | K2 | 45 |
 | K3 | 18 |
-| K4 | 40 |
+| K4 | 41 |
 | K5 | 9 |
 | offen | 2 |
-| **gesamt** | **388** |
+| **gesamt** | **401** |
 
-Gluon-RAMpe passt: **ja 42**, teilweise 51, nein/unnötig 295.
+Gluon-RAMpe passt: **ja 42**, teilweise 51, nein/unnötig 308.
 
 Gluon-RAMpe passt "ja": `ocedo-koala`, `ocedo-raccoon`, `mikrotik-routerboard-951ui-2nd-hap`, `mikrotik-routerboard-mapl-2nd`, `mikrotik-routerboard-wap-g-5hact2hnd`, `mikrotik-routerboard-wapr-2nd`, `gl.inet-gl-e750`, `gl.inet-gl-xe300`, `zte-mf286r`, `asus-lyra-map-ac2200`, `avm-fritz-box-7520`, `avm-fritz-box-7530`, `avm-fritz-repeater-1200`, `avm-fritz-repeater-3000`, `linksys-mr8300-dallas`, `mikrotik-discg-5acd`, `mikrotik-hap-ac2`, `mikrotik-sxtsq-5-ac-rbsxtsqg-5acd`, `mikrotik-wap-ac`, `avm-fritz-box-3390`, `avm-fritz-box-7362-sl`, `avm-fritz-box-7412`, `avm-fritz-box-7430`, `asus-rt-ax52`, `asus-tuf-ax4200q`, `d-link-aquila-pro-ai-m30-a1`, `d-link-aquila-pro-ai-m60-a1`, `extreme-networks-ws-ap3825i`, `netgear-wax218`, `tp-link-archer-c2-v1`, `tp-link-archer-c20-v1`, `asus-rt-ax53u`, `genexis-pulse-ex400`, `mikrotik-routerboard-750gr3`, `netgear-wndr3700-v5`, `xiaomi-mi-router-3g`, `xiaomi-mi-router-ac2100`, `xiaomi-redmi-router-ac2100`, `zyxel-wsm20`, `tp-link-archer-c20-v5`, `tp-link-archer-c50-v4`, `tp-link-archer-c50-v6-ca-eu-ru`.
 
 | Level | Geräte |
 |---|---:|
 | L0 | 12 |
-| L0.1 | 78 |
-| L1 | 24 |
+| L0.1 | 80 |
+| L1 | 26 |
 | L2 | 1 |
 | L3 | 40 |
-| L4 | 89 |
-| L5 | 71 |
+| L4 | 92 |
+| L5 | 74 |
 | L6 | 16 |
 | L7 | 15 |
-| L8 | 3 |
-| offen | 39 |
+| L8 | 4 |
+| offen | 41 |
 
-Risiko: normal 367, bootloader 20, offen 1 (Merkmale und Regeln in `scripts/level.py`).
+Risiko: normal 380, bootloader 20, offen 1 (Merkmale und Regeln in `scripts/level.py`).
 
 <!-- END erzeugt:zahlen -->
 
@@ -294,7 +294,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-archer-c5-v1](#tp-link-archer-c5-v1) | TP-Link Archer C5 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c5-v1.md) |
 | [tp-link-archer-c58-v1](#tp-link-archer-c58-v1) | TP-Link Archer C58 v1 (broken) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c58-v1.md) |
 | [tp-link-archer-c59-v1](#tp-link-archer-c59-v1) | TP-Link Archer C59 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c59-v1.md) |
-| [tp-link-archer-c6-v2-eu-ru-jp](#tp-link-archer-c6-v2-eu-ru-jp) | TP-Link Archer C6 v2 (EU/RU/JP) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md) |
+| [tp-link-archer-c6-v2-eu-ru-jp](#tp-link-archer-c6-v2-eu-ru-jp) | TP-Link Archer C6 v2 (EU/RU/JP) | ath79-generic | K0 | L1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md) |
 | [tp-link-archer-c60-v1](#tp-link-archer-c60-v1) | TP-Link Archer C60 v1 | ath79-generic | K2 | offen | normal | [`sonderweg-tp-link-archer-c60-v1`](#familie-sonderweg-tp-link-archer-c60-v1) | webui-upload | nein | nein | teilweise | ja |  |
 | [tp-link-archer-c7-v2](#tp-link-archer-c7-v2) | TP-Link Archer C7 v2 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c7-v2.md) |
 | [tp-link-archer-c7-v4](#tp-link-archer-c7-v4) | TP-Link Archer C7 v4 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c7-v4.md) |
@@ -312,6 +312,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-eap225-outdoor-v1](#tp-link-eap225-outdoor-v1) | TP-Link EAP225-Outdoor v1 | ath79-generic | K0+ | L4 | normal | [`tplink-eap-ssh`](#familie-tplink-eap-ssh) | ssh | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-eap225-outdoor-v1.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=4f86edf477edbc0f20b5a49a69f658fa82158284 |
 | [tp-link-eap225-outdoor-v3](#tp-link-eap225-outdoor-v3) | TP-Link EAP225-Outdoor v3 | ath79-generic | K0+ | L4 | normal | [`tplink-eap-ssh`](#familie-tplink-eap-ssh) | ssh | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-eap225-outdoor-v3.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=7e4de89e631aaf56be5375662b7d5ed0f27e26f6 |
 | [tp-link-eap225-wall-v2](#tp-link-eap225-wall-v2) | TP-Link EAP225-Wall v2 | ath79-generic | K0+ | L4 | normal | [`tplink-eap-ssh`](#familie-tplink-eap-ssh) | ssh | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-eap225-wall-v2.md) |
+| [tp-link-f52-outdoor-v1](#tp-link-f52-outdoor-v1) | TP-Link Festa F52-Outdoor v1 | ath79-generic | K0+ | L4 | normal | [`tplink-eap-ssh`](#familie-tplink-eap-ssh) | ssh | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=ed5b7f0f218875d9332274c573e700efa00acc33 |
 | [tp-link-tl-wdr3500-v1](#tp-link-tl-wdr3500-v1) | TP-Link TL-WDR3500 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wdr3500-v1.md) |
 | [tp-link-tl-wdr3600-v1](#tp-link-tl-wdr3600-v1) | TP-Link TL-WDR3600 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wdr3600-v1.md) |
 | [tp-link-tl-wdr4300-v1](#tp-link-tl-wdr4300-v1) | TP-Link TL-WDR4300 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wdr4300-v1.md) |
@@ -322,7 +323,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-tl-wr2543n-nd](#tp-link-tl-wr2543n-nd) | TP-Link TL-WR2543N/ND v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr2543n-nd.md) |
 | [tp-link-tl-wr810n-v1](#tp-link-tl-wr810n-v1) | TP-Link TL-WR810N v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr810n-v1.md) |
 | [tp-link-tl-wr842n-v3](#tp-link-tl-wr842n-v3) | TP-Link TL-WR842N v3 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr842n-v3.md) |
-| [tp-link-tl-wr902ac-v1](#tp-link-tl-wr902ac-v1) | TP-Link TL-WR902AC v1 (broken) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr902ac-v1.md) |
+| [tp-link-tl-wr902ac-v1](#tp-link-tl-wr902ac-v1) | TP-Link TL-WR902AC v1 (broken) | ath79-generic | K0 | L1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr902ac-v1.md) |
 | [tp-link-wbs210-v1](#tp-link-wbs210-v1) | TP-Link WBS210 v1 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs210-v1.md) |
 | [tp-link-wbs210-v2](#tp-link-wbs210-v2) | TP-Link WBS210 v2 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs210-v2.md) |
 | [tp-link-wbs510-v1](#tp-link-wbs510-v1) | TP-Link WBS510 v1 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs510-v1.md) |
@@ -368,6 +369,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [aruba-instant-on-ap11d](#aruba-instant-on-ap11d) | Aruba Instant On AP11D (Alias von aruba-ap-303h) | ipq40xx-generic | K4 | L6 | normal | [`aruba-apboot`](#familie-aruba-apboot) | tftp-client | ja | nein | teilweise | Alias | [Anleitung](../anleitungen/de/aruba-instant-on-ap11d.md) |
 | [aruba-instant-on-ap17](#aruba-instant-on-ap17) | Aruba Instant On AP17 (Alias von aruba-ap-365) | ipq40xx-generic | K4 | L6 | normal | [`aruba-apboot`](#familie-aruba-apboot) | tftp-client | ja | USB | teilweise | Alias | [Anleitung](../anleitungen/de/aruba-instant-on-ap17.md) |
 | [asus-lyra-map-ac2200](#asus-lyra-map-ac2200) | ASUS Lyra MAP-AC2200 | ipq40xx-generic | K1 | L4 | normal | [`sonderweg-asus-lyra-map-ac2200`](#familie-sonderweg-asus-lyra-map-ac2200) | ssh | nein | nein | ja | ja | https://openwrt.org/toh/asus/lyra_map-ac2200#oem_easy_installation |
+| [asus-lyra-mini-map-ac1300](#asus-lyra-mini-map-ac1300) | ASUS Lyra Mini MAP-AC1300 | ipq40xx-generic | K1 | L4 | normal | [`sonderweg-asus-lyra-mini-map-ac1300`](#familie-sonderweg-asus-lyra-mini-map-ac1300) | ssh | nein | nein | möglich |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=120b70a6e267a23cc7675703b311a62769abe334 |
 | [avm-fritz-box-4040](#avm-fritz-box-4040) | AVM FRITZ!Box 4040 | ipq40xx-generic | K1d | L5 | normal | [`avm-eva-ftp`](#familie-avm-eva-ftp) | ftp | nein | nein | nein |  | [Anleitung](../anleitungen/de/avm-fritz-box-4040.md); https://fritz-tools.readthedocs.io/ |
 | [avm-fritz-box-7520](#avm-fritz-box-7520) | AVM FRITZ!Box 7520 (Alias von avm-fritz-box-7530) | ipq40xx-generic | K2 | L5 | normal | [`avm-eva-uboot`](#familie-avm-eva-uboot) | ftp | nein | nein | ja | Alias | [Anleitung](../anleitungen/de/avm-fritz-box-7520.md); https://openwrt.org/toh/avm/avm_fritz_box_7530#installation |
 | [avm-fritz-box-7530](#avm-fritz-box-7530) | AVM FRITZ!Box 7530 | ipq40xx-generic | K2 | L5 | normal | [`avm-eva-uboot`](#familie-avm-eva-uboot) | ftp | nein | nein | ja | ja | [Anleitung](../anleitungen/de/avm-fritz-box-7530.md); https://openwrt.org/toh/avm/avm_fritz_box_7530#installation |
@@ -386,7 +388,11 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [meraki-mr33-access-point](#meraki-mr33-access-point) | Cisco Meraki MR33 | ipq40xx-generic | K5 | L7 | bootloader | [`sonderweg-meraki-mr33-access-point`](#familie-sonderweg-meraki-mr33-access-point) | tftp-server-am-geraet | ja | ja | nein |  | https://openwrt.org/toh/meraki/mr33 |
 | [netgear-ex6100v2](#netgear-ex6100v2) | NETGEAR EX6100 v2 | ipq40xx-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-ex6100v2.md) |
 | [netgear-ex6150v2](#netgear-ex6150v2) | NETGEAR EX6150 v2 | ipq40xx-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-ex6150v2.md); https://freifunk-ingolstadt.de/eigener-freifunk-hotspot/anleitung/installationsanleitung-fuer-netgear-wi-fi-range-extender-ex6150-v2/ |
+| [netgear-rbr20](#netgear-rbr20) | NETGEAR Orbi RBR20 | ipq40xx-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=251d551fa6be3d367086abb8a7f6413384cc4775 |
+| [netgear-rbr40](#netgear-rbr40) | NETGEAR Orbi RBR40 v1 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
 | [netgear-rbr50](#netgear-rbr50) | NETGEAR Orbi RBR50 v1 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-rbr50.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
+| [netgear-rbs20](#netgear-rbs20) | NETGEAR Orbi RBS20 | ipq40xx-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=0db1b11073af0282282e3c825a0498c19c837383 |
+| [netgear-rbs40](#netgear-rbs40) | NETGEAR Orbi RBS40 v1 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
 | [netgear-rbs50](#netgear-rbs50) | NETGEAR Orbi RBS50 v1 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-rbs50.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
 | [netgear-srr60](#netgear-srr60) | NETGEAR Orbi Pro SRR60 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-srr60.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
 | [netgear-srs60](#netgear-srs60) | NETGEAR Orbi Pro SRS60 | ipq40xx-generic | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-srs60.md); https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa |
@@ -394,6 +400,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [openmesh-a62](#openmesh-a62) | OpenMesh A62 | ipq40xx-generic | K0+ | L5 | normal | [`ap51-flash`](#familie-ap51-flash) | herstellertool | nein | nein | nein |  | - |
 | [plasma-cloud-pa1200](#plasma-cloud-pa1200) | Plasma Cloud PA1200 | ipq40xx-generic | K0+ | L5 | normal | [`ap51-flash`](#familie-ap51-flash) | herstellertool | nein | nein | nein |  | - |
 | [plasma-cloud-pa2200](#plasma-cloud-pa2200) | Plasma Cloud PA2200 | ipq40xx-generic | K0+ | L5 | normal | [`ap51-flash`](#familie-ap51-flash) | herstellertool | nein | nein | nein |  | - |
+| [tp-link-deco-m5-v3](#tp-link-deco-m5-v3) | TP-Link Deco M5 v3 | ipq40xx-generic | K1d | L4 | normal | [`tplink-tftp-recovery`](#familie-tplink-tftp-recovery) | tftp-client-am-geraet | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=30ab457be5dcf693eac234856a9db393fa2be9eb |
 | [zte-mf289f](#zte-mf289f) | ZTE MF289F | ipq40xx-generic | K4 | L7 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client | ja | ja | teilweise | ja | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=0de6a3339f1aadc1de2c9371435e3de239a00645 |
 | [zyxel-nbg6617](#zyxel-nbg6617) | Zyxel NBG6617 | ipq40xx-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/zyxel-nbg6617.md) |
 | [mikrotik-discg-5acd](#mikrotik-discg-5acd) | MikroTik DISC Lite5 ac (Alias von mikrotik-sxtsq-5-ac-rbsxtsqg-5acd) | ipq40xx-mikrotik | K1 | L4 | normal | [`mikrotik-netboot`](#familie-mikrotik-netboot) | tftp-client | nein | nein | ja | Alias | - |
@@ -465,6 +472,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-archer-ax80-v1](#tp-link-archer-ax80-v1) | TP-Link Archer AX80 v1 (US/RU/CA) | mediatek-filogic | K4 | offen | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | ? | teilweise | ja |  |
 | [tp-link-eap683-lr](#tp-link-eap683-lr) | TP-Link EAP683-LR | mediatek-filogic | K4 | L8 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | ja | teilweise | ja |  |
 | [tp-link-eap683-ur](#tp-link-eap683-ur) | TP-Link EAP683-UR (Alias von tp-link-eap683-lr) | mediatek-filogic | K4 | L8 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | ja | teilweise |  |  |
+| [tp-link-fr365-v1](#tp-link-fr365-v1) | TP-Link Festa FR365 v1 | mediatek-filogic | K4 | L8 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | ja | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=e507398b88322a69417de47b94942ab53dae4603 |
 | [tp-link-re6000xd](#tp-link-re6000xd) | TP-Link RE6000XD | mediatek-filogic | K4 | L7 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | ja | teilweise | ja |  |
 | [tp-link-tl-xdr4288](#tp-link-tl-xdr4288) | TP-Link TL-XDR4288 | mediatek-filogic | K3 | L4 | bootloader |  | Shell | nein | nein | teilweise | ja |  |
 | [tp-link-tl-xdr6086](#tp-link-tl-xdr6086) | TP-Link TL-XDR6086 | mediatek-filogic | K3 | L4 | bootloader |  | Shell | nein | nein | teilweise | ja |  |
@@ -497,10 +505,14 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [extreme-networks-ws-ap3825i](#extreme-networks-ws-ap3825i) | Extreme Networks WS-AP3825i | mpc85xx-p1020 | K4 | L6 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client-am-geraet | ja | nein | ja | ja | [Anleitung](../anleitungen/de/extreme-networks-ws-ap3825i.md); https://forum.darmstadt.freifunk.net/t/flashing-of-the-extreme-networks-ws-ap3825i/923 |
 | [hewlett-packard-msm460](#hewlett-packard-msm460) | HPE MSM460 | mpc85xx-p1020 | K5 | L4 | bootloader | [`sonderweg-hewlett-packard-msm460`](#familie-sonderweg-hewlett-packard-msm460) | tftp-server-am-geraet | nein | nein | nein |  | [Anleitung](../anleitungen/de/hewlett-packard-msm460.md); https://github.com/blocktrron/msm460-flashing?tab=readme-ov-file |
 | [ocedo-panda](#ocedo-panda) | OCEDO Panda | mpc85xx-p1020 | K1 | offen | normal | [`ocedo-tftp`](#familie-ocedo-tftp) | tftp-client-am-geraet | nein | nein | teilweise | ja |  |
+| [linksys-mx5500](#linksys-mx5500) | Linksys MX5500 (Atlas 6 Pro) | qualcommax-ipq50xx | K0 | L0.1 | normal | [`sonderweg-linksys-mx5300`](#familie-sonderweg-linksys-mx5300) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=398f4a97378e2f645badc1aef3d0e9fd76f6665d |
 | [mercusys-mr3000x-v2](#mercusys-mr3000x-v2) | Mercusys MR3000X v2.0 (Alias von mercusys-mr80x-v2) | qualcommax-ipq50xx | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/mercusys-mr3000x-v2.md) |
 | [mercusys-mr80x-v2](#mercusys-mr80x-v2) | Mercusys MR80X v2 | qualcommax-ipq50xx | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/mercusys-mr80x-v2.md) |
 | [gl.inet-gl-ax1800](#gl.inet-gl-ax1800) | GL.iNet GL-AX1800 | qualcommax-ipq60xx | K0 | L0.1 | normal |  | webui-upload | nein | nein | nein |  |  |
 | [gl.inet-gl-axt1800](#gl.inet-gl-axt1800) | GL.iNet GL-AXT1800 | qualcommax-ipq60xx | K0 | L0.1 | normal |  | webui-upload | nein | nein | nein |  |  |
+| [netgear-wax610](#netgear-wax610) | NETGEAR WAX610 | qualcommax-ipq60xx | K0 | offen | normal | [`sonderweg-netgear-wax610`](#familie-sonderweg-netgear-wax610) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=a0c1c9df9746c559bcc855b5dc01c492658d8e73 |
+| [netgear-wax610y](#netgear-wax610y) | NETGEAR WAX610Y | qualcommax-ipq60xx | K0 | offen | normal | [`sonderweg-netgear-wax610`](#familie-sonderweg-netgear-wax610) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=a0c1c9df9746c559bcc855b5dc01c492658d8e73 |
+| [linksys-mx4200v1](#linksys-mx4200v1) | Linksys MX4200 v1 | qualcommax-ipq807x | K0 | L0.1 | normal | [`sonderweg-linksys-mx5300`](#familie-sonderweg-linksys-mx5300) | webui-upload | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1 |
 | [linksys-mx5300](#linksys-mx5300) | Linksys MX5300 | qualcommax-ipq807x | K0 | L0.1 | normal | [`sonderweg-linksys-mx5300`](#familie-sonderweg-linksys-mx5300) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/linksys-mx5300.md) |
 | [netgear-wax218](#netgear-wax218) | NETGEAR WAX218 | qualcommax-ipq807x | K1 | offen | normal | [`sonderweg-netgear-wax218`](#familie-sonderweg-netgear-wax218) | webui-upload | nein | nein | ja | ja | - |
 | [tp-link-eap620-hd-v1](#tp-link-eap620-hd-v1) | TP-Link EAP620 HD v1 | qualcommax-ipq807x | K4 | L8 | normal | [`seriell-tftp`](#familie-seriell-tftp) | tftp-client | ja | ja | teilweise | ja | - |
@@ -542,6 +554,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [netgear-wac104](#netgear-wac104) | NETGEAR WAC104 | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wac104.md) |
 | [netgear-wax202](#netgear-wax202) | NETGEAR WAX202 | ramips-mt7621 | K0 | L0.1 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/netgear-wax202.md); https://openwrt.org/toh/netgear/wax202#oem_easy_installation |
 | [netgear-wndr3700-v5](#netgear-wndr3700-v5) | NETGEAR WNDR3700 v5 | ramips-mt7621 | K0+ | L5 | normal | [`netgear-nmrp`](#familie-netgear-nmrp) | herstellertool | nein | nein | ja | ja | [Anleitung](../anleitungen/de/netgear-wndr3700-v5.md) |
+| [plasma-cloud-pax1800-lite](#plasma-cloud-pax1800-lite) | Plasma Cloud PAX1800-Lite | ramips-mt7621 | K0+ | L5 | normal | [`ap51-flash`](#familie-ap51-flash) | herstellertool | nein | nein | nein |  | https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=c7c54f313425d8f05203d141d056a104ee05c512 |
 | [totolink-x5000r](#totolink-x5000r) | TOTOLINK X5000R | ramips-mt7621 | K1d | L1 | normal | [`sonderweg-totolink-x5000r`](#familie-sonderweg-totolink-x5000r) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/totolink-x5000r.md) |
 | [tp-link-archer-ax23-v1](#tp-link-archer-ax23-v1) | TP-Link Archer AX23 v1 (Gluon: broken) | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-ax23-v1.md) |
 | [tp-link-archer-c6-v3](#tp-link-archer-c6-v3) | TP-Link Archer C6 v3 (Gluon: broken) | ramips-mt7621 | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v3.md) |
@@ -612,7 +625,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 
 ### Familie `ap51-flash`
 
-26 Gerät(e).
+27 Gerät(e).
 
 #### openmesh-a40
 
@@ -1558,6 +1571,44 @@ Plasma Cloud PA2200 · ipq40xx-generic · K0+
 - **Gluon-RAMpe passt:** nein, nicht nötig (factory über ap51-flash)
 - **Quelle (OpenWrt-Commit):** OpenWrt 4871fd2616acb03fefe69b068955dba36eb00770
 - **Detail-Anleitung:** -
+
+#### plasma-cloud-pax1800-lite
+
+Plasma Cloud PAX1800-Lite · ramips-mt7621 · K0+
+
+- **Weg ab Werk:** ap51-flash schiebt das Gluon-factory beim Einschalten in den U-Boot [geprüft]
+- **Schritte (Normalweg):**
+  1. Modell auf dem Typenschild genau ablesen: PAX1800-Lite [abgeleitet]
+  2. Gluon-factory bereitlegen, nicht sysupgrade [geprüft: ap51-flash-Doku getting-started 'Which image file to use']
+  3. Rechner per LAN-Kabel direkt mit dem Gerät verbinden (oder einfacher unmanaged Switch, kein Router) [geprüft: ap51-flash-Doku getting-started]
+  4. Am Rechner keine IP aus 192.168.1.0/24, 192.168.99.0/24, 192.168.100.0/24 verwenden und keinen anderen TFTP-Server laufen lassen [geprüft: ap51-flash-Doku getting-started]
+  5. ap51-flash mit root-/Administratorrechten starten [geprüft: ap51-flash-Doku getting-started]
+  6. Erst dann das Gerät einschalten (Strom/PoE anstecken), der Bootloader nimmt das Image beim Einschalten an [geprüft]
+  7. ap51-flash meldet 'device type ... detected', dann 'image successfully transmitted - writing image to flash': ab hier nicht Strom ziehen [geprüft: ap51-flash-Doku getting-started]
+  8. Warten bis 'flash complete. Device ready to unplug.' [geprüft: ap51-flash-Doku getting-started]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Taste und Zeitpunkt:** keine Taste; ap51-flash zuerst starten, dann Gerät einschalten (Strom/PoE anstecken), der Bootloader fragt bei jedem Start kurz nach ap51-flash [geprüft: ap51-flash-Doku getting-started]
+- **Sichtbare Zeichen:** am Rechner, nicht am Gerät: ap51-flash meldet 'device type ... detected', dann 'image successfully transmitted - writing image to flash' (ab hier nicht Strom ziehen), fertig bei 'flash complete. Device ready to unplug.' [geprüft: ap51-flash-Doku getting-started]; LED-Muster während des Flashens in keiner Quelle
+- **Übertragung:** herstellertool: ap51-flash (Rechner direkt am Gerät)
+- **Anschluss:** LAN-Kabel direkt zum Gerät (oder einfacher unmanaged Switch, kein Router) [geprüft: ap51-flash-Doku getting-started]
+- **Adressen:** keine feste IP nötig, aber keine IP aus 192.168.1.0/24, 192.168.99.0/24, 192.168.100.0/24; kein anderer TFTP-Server aktiv [geprüft: ap51-flash-Doku getting-started]
+- **Programm:** ap51-flash (fertige Binaries für Linux, Windows mit Npcap; macOS selbst bauen), root-/Administratorrechte [geprüft: ap51-flash-Doku getting-started]
+- **Datei:** Gluon-factory, nicht sysupgrade [geprüft: ap51-flash-Doku getting-started 'Which image file to use']
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = programm; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** ap51-flash
+- **Typenschild/Verwechslung:** PAX1800 ohne "Lite" ist ein anderes Gerät [abgeleitet: Modellname]; ein Image für ein anderes Modell erkennt ap51-flash und meldet 'no image for' [abgeleitet: ap51-flash-Doku Troubleshooting]
+- **initramfs-Link:** [25.12.7: initramfs-kernel.bin](https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/openwrt-25.12.7-ramips-mt7621-plasmacloud_pax1800-lite-initramfs-kernel.bin)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/openwrt-25.12.7-ramips-mt7621-plasmacloud_pax1800-lite-squashfs-factory.bin)
+- **Stock-Teile:** -
+- **RAM:** 448 MB
+- **Dauer:** nicht Strom ziehen zwischen 'image successfully transmitted' und 'flash complete' [geprüft: ap51-flash-Doku getting-started]
+- **Notweg:** [Alternative] seriell: initramfs per TFTP booten, dann sysupgrade [geprüft: Commit c7c54f31]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory über ap51-flash)
+- **Quelle (OpenWrt-Commit):** OpenWrt c7c54f313425d8f05203d141d056a104ee05c512
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=c7c54f313425d8f05203d141d056a104ee05c512
 
 ### Familie `aruba-apboot`
 
@@ -5313,7 +5364,7 @@ x86 (x86-legacy) · x86-legacy · K0
 
 ### Familie `k0-webui`
 
-86 Gerät(e).
+88 Gerät(e).
 
 #### buffalo-wzr-600dhp
 
@@ -5994,12 +6045,13 @@ TP-Link Archer C6 v2 (EU/RU/JP) · ath79-generic · K0
   4. Rechner mit dem Router verbinden und die Herstelleroberfläche im Browser öffnen [geprüft]
   5. factory-Image über die Firmware-Upgrade-Seite hochladen [geprüft]
   6. Warten, bis der Router mit Gluon neu gestartet ist [abgeleitet]
+- **Warnung:** Ab Gluon 2026.1 gibt es kein factory-Image mehr: erst das factory-Image der Version 26122313sta (Gluon 2025.1) einspielen, dann das sysupgrade-Image der aktuellen Version [geprüft: Images auf dem Firmware-Server; am Gerät nicht erprobt]
 - **Übertragung:** webui-upload (Stock-Web-UI); alternativ tftp-client-am-geraet: Server 192.168.0.66, Datei ArcherC6v2_tp_recovery.bin
 - **Programm:** Browser [geprüft]
 - **Datei:** Gluon-factory-Image (nur EU/RU/JP-Variante) [geprüft]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = ja; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
 - **Werkzeug/Spezial:** -
 - **Typenschild/Verwechslung:** nur Archer C6 v2 (und Archer A6 v2) der Regionen EU, RU, JP; die US-/TW-Variante hat andere GPIOs/Flash-Layout und ein eigenes Image (ARCHER-C6-V2-US), das Gluon nicht baut: Region auf dem Typenschild prüfen [geprüft: tplink-safeloader ARCHER-C6-V2 / -US, Commit d03aae1a; Gluon targets/ath79-generic]
@@ -6012,7 +6064,7 @@ TP-Link Archer C6 v2 (EU/RU/JP) · ath79-generic · K0
 - **Gluon-RAMpe passt:** nicht nötig (Gluon-factory)
 - **Quelle (OpenWrt-Commit):** d03aae1a09fce5a5d5747855bc07ee1f54388e03 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md
-- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; tftp_datei = ArcherC6v2_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; tftp_dauer = etwa 150 Sekunden; sicherheit = abgeleitet; sicherheit_hinweis = Am ehesten klappt es mit der TP-Link-Firmware 1.3.3 oder 1.3.7.
+- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; tftp_datei = ArcherC6v2_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; tftp_dauer = etwa 150 Sekunden; sicherheit = abgeleitet; sicherheit_hinweis = Am ehesten klappt es mit der TP-Link-Firmware 1.3.3 oder 1.3.7.; factory_alt_version = 26122313sta; factory_alt_url = https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-archer-c6-v2-eu-ru-jp.bin
 
 #### tp-link-archer-c7-v2
 
@@ -6786,12 +6838,13 @@ TP-Link TL-WR902AC v1 (broken) · ath79-generic · K0
   4. Rechner mit dem Router verbinden und die Herstelleroberfläche im Browser öffnen [geprüft]
   5. update.bin über die Firmware-Upgrade-Seite hochladen [geprüft]
   6. Warten, bis der Router mit Gluon neu gestartet ist [abgeleitet]
+- **Warnung:** Ab Gluon 2026.1 gibt es kein factory-Image mehr: erst das factory-Image der Version 26122313sta (Gluon 2025.1) einspielen, dann das sysupgrade-Image der aktuellen Version [geprüft: Images auf dem Firmware-Server; am Gerät nicht erprobt]
 - **Übertragung:** webui-upload (Stock-Web-UI); alternativ tftp-client-am-geraet: Server 192.168.0.66, Datei wr902acv1_un_tp_recovery.bin
 - **Programm:** Browser [geprüft]
 - **Datei:** Gluon-factory-Image, vor dem Hochladen in update.bin umbenennen [geprüft: Wiki toh:tp-link:tl-wr902ac_v1]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = ja; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
 - **Werkzeug/Spezial:** -
 - **Typenschild/Verwechslung:** Gehäuse fast gleich wie TL-MR3020, anderes Gerät [geprüft: Commit 60de1fdb]; Supportliste nur EU und US [geprüft: tplink-safeloader TL-WR902AC-V1]
@@ -6804,7 +6857,7 @@ TP-Link TL-WR902AC v1 (broken) · ath79-generic · K0
 - **Gluon-RAMpe passt:** nicht nötig (Gluon-factory)
 - **Quelle (OpenWrt-Commit):** 60de1fdbb4492b5270edf49d634979c0cfd1e743 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/tp-link-tl-wr902ac-v1.md
-- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; dateiname = update.bin; tftp_datei = wr902acv1_un_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; sicherheit = quelle
+- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; dateiname = update.bin; tftp_datei = wr902acv1_un_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; sicherheit = quelle; factory_alt_version = 26122313sta; factory_alt_url = https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-tl-wr902ac-v1.bin
 
 #### tp-link-wbs210-v1
 
@@ -7238,6 +7291,66 @@ NETGEAR EX6150 v2 · ipq40xx-generic · K0
 - **Quelle (OpenWrt-Commit):** OpenWrt 970f1914be3f299fb302ca74a214589397000858
 - **Detail-Anleitung:** anleitungen/de/netgear-ex6150v2.md; https://freifunk-ingolstadt.de/eigener-freifunk-hotspot/anleitung/installationsanleitung-fuer-netgear-wi-fi-range-extender-ex6150-v2/
 - **Werte für die Anleitung:** nach_upload = eine zweite Rückfrage, weil die Netgear-Oberfläche die Freifunk-Firmware für eine ältere Version hält; bestätige auch sie; sicherheit = quelle; strom = aus der Steckdose (das Netzteil ist eingebaut)
+
+#### netgear-rbr20
+
+NETGEAR Orbi RBR20 · ipq40xx-generic · K0
+
+- **Weg ab Werk:** Gluon-factory (`.img`) über das Firmware-Update der Netgear-Oberfläche oder mit nmrpflash [geprüft]
+- **Schritte (Normalweg):**
+  1. Typ prüfen: RBR20 (Router) [geprüft: Commit 251d551f]
+  2. Gluon-factory-Image (`.img`) bereitlegen [geprüft]
+  3. Rechner mit dem Gerät verbinden und die Netgear-Oberfläche im Browser öffnen [abgeleitet]
+  4. factory-Image über die Firmware-Update-Seite hochladen [geprüft: Commit 251d551f]
+  5. Warten, bis das Gerät von selbst neu startet [abgeleitet]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** webui-upload; alternativ herstellertool (NMRP mit nmrpflash)
+- **Programm:** Browser [geprüft: Commit 251d551f]
+- **Datei:** Gluon-factory (`.img`) [geprüft: Commit 251d551f]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** RBS20 (Satellit) hat ein eigenes Image, halb so viel RAM und Flash [geprüft: Commit 0db1b110]
+- **initramfs-Link:** [25.12.7: initramfs-zImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbr20-initramfs-zImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.img](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbr20-squashfs-factory.img)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Notweg:** [Alternative] nmrpflash mit demselben factory-Image [geprüft: Commit 251d551f]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 251d551fa6be3d367086abb8a7f6413384cc4775
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=251d551fa6be3d367086abb8a7f6413384cc4775
+
+#### netgear-rbs20
+
+NETGEAR Orbi RBS20 · ipq40xx-generic · K0
+
+- **Weg ab Werk:** Gluon-factory (`.img`) über das Firmware-Update der Netgear-Oberfläche oder mit nmrpflash [geprüft]
+- **Schritte (Normalweg):**
+  1. Typ prüfen: RBS20 (Satellit) [geprüft: Commit 0db1b110]
+  2. Gluon-factory-Image (`.img`) bereitlegen [geprüft]
+  3. Rechner mit dem Gerät verbinden und die Netgear-Oberfläche im Browser öffnen [abgeleitet]
+  4. factory-Image über die Firmware-Update-Seite hochladen [geprüft: Commit 0db1b110]
+  5. Warten, bis das Gerät von selbst neu startet [abgeleitet]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** webui-upload; alternativ herstellertool (NMRP mit nmrpflash)
+- **Programm:** Browser [geprüft: Commit 0db1b110]
+- **Datei:** Gluon-factory (`.img`) [geprüft: Commit 0db1b110]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** RBR20 (Router) hat ein eigenes Image [geprüft: Commit 0db1b110]
+- **initramfs-Link:** [25.12.7: initramfs-zImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbs20-initramfs-zImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.img](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbs20-squashfs-factory.img)
+- **Stock-Teile:** -
+- **RAM:** 256 MB
+- **Notweg:** [Alternative] nmrpflash mit demselben factory-Image [geprüft: Commit 0db1b110]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 0db1b11073af0282282e3c825a0498c19c837383
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=0db1b11073af0282282e3c825a0498c19c837383
 
 #### zyxel-nbg6617
 
@@ -8517,7 +8630,48 @@ MikroTik hEX RB750Gr3 (Alias mikrotik-routerboard-hex-v3) · ramips-mt7621 · K1
 
 ### Familie `netgear-nmrp`
 
-15 Gerät(e).
+17 Gerät(e).
+
+#### netgear-rbr40
+
+NETGEAR Orbi RBR40 v1 · ipq40xx-generic · K0+
+
+- **Weg ab Werk:** Gluon-factory (`.img`) läuft nur auf Boot-Partition 1, die Netgear-UI schreibt immer in die andere: entweder nmrpflash beim Einschalten, oder Telnet über debug.htm einschalten, `artmtd -w boot_part 02`, Neustart, dann Web-UI [geprüft]
+- **Schritte (Normalweg):**
+  1. Typ prüfen: RBR40 v1 (Router), nicht RBS40 [geprüft: Commit 3121bf4f; "v1" aus dem Gluon-Namen]
+  2. Rechner per LAN-Kabel direkt an den Port nahe der Ein/Aus-Taste [geprüft: Commit 2cb24b3]
+  3. Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]
+  4. Gerät ausschalten [geprüft: nmrpflash-README]
+  5. nmrpflash mit Rechten zum Rohzugriff aufs Netz und dem Image starten [geprüft: nmrpflash-README]
+  6. Bei 'Waiting for Ethernet connection' das Gerät einschalten [geprüft: nmrpflash-README]
+  7. nmrpflash meldet 'Received upload request', 'Uploading ... OK', dann 'Waiting for remote to respond': jetzt nicht Strom ziehen [geprüft: nmrpflash-README]
+  8. Warten, fertig erst bei 'Remote finished' / 'Reboot your device now.' [geprüft: nmrpflash-README]
+  9. Nach etwa einer Minute startet das Gerät in die neue Firmware, sonst einmal neu starten [geprüft: Commit 2cb24b3]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit; der Weg steht im Commit des baugleichen SRR60/SRS60, auf den der Commit verweist [geprüft: Commit 3121bf4f]
+- **Taste und Zeitpunkt:** nmrpflash-Weg: keine Taste; Gerät aus, nmrpflash starten, bei 'Waiting for Ethernet connection' Gerät einschalten (manche Netgear-Geräte brauchen dabei zusätzlich die Reset-Taste) [geprüft: nmrpflash-README]
+- **Sichtbare Zeichen:** am Rechner: nmrpflash meldet 'Received upload request', 'Uploading ... OK', dann 'Waiting for remote to respond' (Gerät schreibt, evtl. mit blinkenden LEDs, jetzt nicht Strom ziehen), fertig erst bei 'Remote finished' / 'Reboot your device now.' [geprüft: nmrpflash-README]; nach etwa einer Minute startet das Gerät direkt in die neue Firmware [geprüft: Commit 2cb24b3]
+- **Übertragung:** herstellertool (NMRP mit nmrpflash, Rechner notfalls 10.164.183.253); oder telnet 192.168.1.250 + webui-upload
+- **Anschluss:** LAN-Kabel direkt vom Rechner an den LAN-Port (oft blau, bei mehreren den mit '1') [geprüft: nmrpflash-README]; Kabel an den Port nahe der Ein/Aus-Taste [geprüft: Commit 2cb24b3]
+- **Adressen:** nmrpflash vergibt die IPs selbst (10.164.183.252/253) [geprüft: nmrpflash-README]
+- **Programm:** nmrpflash (Linux, macOS, Windows mit Npcap im 'WinPcap Compatibility'-Modus), Rechte zum Rohzugriff aufs Netz; Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]
+- **Datei:** Gluon-factory (`.img`, Vorlage nennt .img/.chk) [geprüft] [geprüft: Commit 2cb24b3]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = programm; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** nmrpflash
+- **Typenschild/Verwechslung:** RBR40 und RBS40 (Set RBK40) haben eigene Images [geprüft: Commit 3121bf4f]
+- **initramfs-Link:** [25.12.7: initramfs-zImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbr40-initramfs-zImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.img](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbr40-squashfs-factory.img)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Dauer:** nach dem Upload schreibt das Gerät; meist wenige Minuten, Berichte bis 15 Minuten und mehr; erst nach 'Reboot your device now.' Strom ziehen [geprüft: nmrpflash-README]; Commit: nach etwa einer Minute bootet OpenWrt [geprüft: Commit 2cb24b3]
+- **Fehlerbild:** startet das Gerät nach etwa einer Minute nicht von selbst in die neue Firmware: einmal neu starten [geprüft: Commit 2cb24b3]; Probleme mit nmrpflash: Rechner fest auf 10.164.183.253 [geprüft: Commit]
+- **Notweg:** [Alternative] Web-Upload über die Netgear-Oberfläche: Gluon läuft nur auf Boot-Partition 1; die Netgear-Oberfläche schreibt immer in die gerade nicht aktive Partition. Daher vorher per Telnet (http://192.168.1.250/debug.htm, admin/password) `artmtd -w boot_part 02` setzen, neu starten, dann Web-Upload [geprüft: Commit 2cb24b3]
+- **Rückweg zur Herstellerfirmware:** nmrpflash mit der Netgear-Firmware (z. B. SRS60-V2.2.1.210.img) [geprüft: Commit 2cb24b3]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 3121bf4f13eb064bea76c2cc3480cacbb1d403de, Anleitung in 2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
 
 #### netgear-rbr50
 
@@ -8559,6 +8713,47 @@ NETGEAR Orbi RBR50 v1 · ipq40xx-generic · K0+
 - **Quelle (OpenWrt-Commit):** OpenWrt 2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
 - **Detail-Anleitung:** anleitungen/de/netgear-rbr50.md; https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
 - **Werte für die Anleitung:** anschluss = die Buchse nahe der Ein/Aus-Taste; nach_neustart = Nach etwa einer Minute startet das Gerät von selbst mit der neuen Firmware; tut es das nicht, einmal aus- und einschalten.; sicherheit = quelle
+
+#### netgear-rbs40
+
+NETGEAR Orbi RBS40 v1 · ipq40xx-generic · K0+
+
+- **Weg ab Werk:** Gluon-factory (`.img`) läuft nur auf Boot-Partition 1, die Netgear-UI schreibt immer in die andere: entweder nmrpflash beim Einschalten, oder Telnet über debug.htm einschalten, `artmtd -w boot_part 02`, Neustart, dann Web-UI [geprüft]
+- **Schritte (Normalweg):**
+  1. Typ prüfen: RBS40 v1 (Satellit), nicht RBR40 [geprüft: Commit 3121bf4f; "v1" aus dem Gluon-Namen]
+  2. Rechner per LAN-Kabel direkt an den Port nahe der Ein/Aus-Taste [geprüft: Commit 2cb24b3]
+  3. Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]
+  4. Gerät ausschalten [geprüft: nmrpflash-README]
+  5. nmrpflash mit Rechten zum Rohzugriff aufs Netz und dem Image starten [geprüft: nmrpflash-README]
+  6. Bei 'Waiting for Ethernet connection' das Gerät einschalten [geprüft: nmrpflash-README]
+  7. nmrpflash meldet 'Received upload request', 'Uploading ... OK', dann 'Waiting for remote to respond': jetzt nicht Strom ziehen [geprüft: nmrpflash-README]
+  8. Warten, fertig erst bei 'Remote finished' / 'Reboot your device now.' [geprüft: nmrpflash-README]
+  9. Nach etwa einer Minute startet das Gerät in die neue Firmware, sonst einmal neu starten [geprüft: Commit 2cb24b3]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit; der Weg steht im Commit des baugleichen SRR60/SRS60, auf den der Commit verweist [geprüft: Commit 3121bf4f]
+- **Taste und Zeitpunkt:** nmrpflash-Weg: keine Taste; Gerät aus, nmrpflash starten, bei 'Waiting for Ethernet connection' Gerät einschalten (manche Netgear-Geräte brauchen dabei zusätzlich die Reset-Taste) [geprüft: nmrpflash-README]
+- **Sichtbare Zeichen:** am Rechner: nmrpflash meldet 'Received upload request', 'Uploading ... OK', dann 'Waiting for remote to respond' (Gerät schreibt, evtl. mit blinkenden LEDs, jetzt nicht Strom ziehen), fertig erst bei 'Remote finished' / 'Reboot your device now.' [geprüft: nmrpflash-README]; nach etwa einer Minute startet das Gerät direkt in die neue Firmware [geprüft: Commit 2cb24b3]
+- **Übertragung:** herstellertool (NMRP mit nmrpflash, Rechner notfalls 10.164.183.253); oder telnet 192.168.1.250 + webui-upload
+- **Anschluss:** LAN-Kabel direkt vom Rechner an den LAN-Port (oft blau, bei mehreren den mit '1') [geprüft: nmrpflash-README]; Kabel an den Port nahe der Ein/Aus-Taste [geprüft: Commit 2cb24b3]
+- **Adressen:** nmrpflash vergibt die IPs selbst (10.164.183.252/253) [geprüft: nmrpflash-README]
+- **Programm:** nmrpflash (Linux, macOS, Windows mit Npcap im 'WinPcap Compatibility'-Modus), Rechte zum Rohzugriff aufs Netz; Firewall am Rechner aus bzw. TFTP vom Gerät erlauben [geprüft: nmrpflash-README]
+- **Datei:** Gluon-factory (`.img`, Vorlage nennt .img/.chk) [geprüft] [geprüft: Commit 2cb24b3]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = programm; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** nmrpflash
+- **Typenschild/Verwechslung:** RBS40 und RBR40 (Set RBK40) haben eigene Images [geprüft: Commit 3121bf4f]
+- **initramfs-Link:** [25.12.7: initramfs-zImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbs40-initramfs-zImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.img](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-netgear_rbs40-squashfs-factory.img)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Dauer:** nach dem Upload schreibt das Gerät; meist wenige Minuten, Berichte bis 15 Minuten und mehr; erst nach 'Reboot your device now.' Strom ziehen [geprüft: nmrpflash-README]; Commit: nach etwa einer Minute bootet OpenWrt [geprüft: Commit 2cb24b3]
+- **Fehlerbild:** startet das Gerät nach etwa einer Minute nicht von selbst in die neue Firmware: einmal neu starten [geprüft: Commit 2cb24b3]; Probleme mit nmrpflash: Rechner fest auf 10.164.183.253 [geprüft: Commit]
+- **Notweg:** [Alternative] Web-Upload über die Netgear-Oberfläche: Gluon läuft nur auf Boot-Partition 1; die Netgear-Oberfläche schreibt immer in die gerade nicht aktive Partition. Daher vorher per Telnet (http://192.168.1.250/debug.htm, admin/password) `artmtd -w boot_part 02` setzen, neu starten, dann Web-Upload [geprüft: Commit 2cb24b3]
+- **Rückweg zur Herstellerfirmware:** nmrpflash mit der Netgear-Firmware (z. B. SRS60-V2.2.1.210.img) [geprüft: Commit 2cb24b3]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 3121bf4f13eb064bea76c2cc3480cacbb1d403de, Anleitung in 2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=2cb24b3f3cd89692f3c0bd137f3f560ada359bfa
 
 #### netgear-rbs50
 
@@ -9499,7 +9694,7 @@ RAVPower RP-WD009 · ramips-mt76x8 · K0
 
 ### Familie `seriell-tftp`
 
-33 Gerät(e).
+34 Gerät(e).
 
 #### enterasys-ws-ap3705i
 
@@ -10328,6 +10523,38 @@ TP-Link EAP683-UR (Alias von tp-link-eap683-lr) · mediatek-filogic · K4
 - **Gluon-RAMpe-Rezept:** kein eigenes Rezept: OpenWrt führt den UR als zweiten Modellnamen des LR-Profils (gleiches DTS), die RAMpe des EAP683 LR gilt (devices/tp-link-eap683-lr.sh)
 - **Quelle (OpenWrt-Commit):** OpenWrt 708dcca80a0b19aacd32e2bd4530b88461f87581; gluon-patches-hardware Zweig v2025.1.x-next, Backport aus OpenWrt main
 
+#### tp-link-fr365-v1
+
+TP-Link Festa FR365 v1 · mediatek-filogic · K4
+
+- **Gluon führt es als broken:** ja
+- **Weg ab Werk:** Gehäuse öffnen, zwei Lötbrücken und eine Stiftleiste, dann im U-Boot das factory per TFTP mit `mtkupgrade` schreiben [geprüft]
+- **Schritte (Normalweg):**
+  1. Gehäuse öffnen [geprüft: Commit e507398b]
+  2. Lötbrücken auf R85 und R86 setzen, vierpolige Stiftleiste an J4 einlöten [geprüft: Commit e507398b]
+  3. Serielle Konsole anschließen [geprüft: Commit e507398b]
+  4. In der U-Boot-Konsole `enable_phy`, `extra_para set extra-para score 100` und `extra_para set extra-para fwFlag good` eingeben [geprüft: Commit e507398b]
+  5. Mit `mtkupgrade` das factory-Image per TFTP schreiben [geprüft: Commit e507398b]
+  6. Gerät neu starten [geprüft: Commit e507398b]
+- **Warnung:** Lötarbeit nötig [geprüft: Commit e507398b]; Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** tftp-client-am-geraet aus der U-Boot-Konsole
+- **Anschluss:** UART an J4, dazu R85 und R86 überbrücken [geprüft: Commit e507398b]
+- **Programm:** Serielles Terminal, TFTP-Server [geprüft: Commit e507398b]
+- **Datei:** Gluon-factory [geprüft: Commit e507398b]
+- **seriell nötig:** ja
+- **Gehäuse öffnen:** ja [geprüft: Commit e507398b]
+- **Level-Merkmale (scripts/level.py):** werkzeug = seriell; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = ja; l8 = ja
+- **Risiko (normal / bootloader / offen):** normal
+- **Level: Einzelentscheidung:** Löten an R85, R86 und J4, UART, TFTP
+- **Werkzeug/Spezial:** Lötkolben
+- **initramfs-Link:** [25.12.7: initramfs-kernel.bin](https://downloads.openwrt.org/releases/25.12.7/targets/mediatek/filogic/openwrt-25.12.7-mediatek-filogic-tplink_fr365-v1-initramfs-kernel.bin)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/mediatek/filogic/openwrt-25.12.7-mediatek-filogic-tplink_fr365-v1-squashfs-factory.bin)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Gluon-RAMpe passt:** nicht nötig (factory im U-Boot), seriell bleibt
+- **Quelle (OpenWrt-Commit):** OpenWrt e507398b88322a69417de47b94942ab53dae4603
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=e507398b88322a69417de47b94942ab53dae4603
+
 #### tp-link-re6000xd
 
 TP-Link RE6000XD · mediatek-filogic · K4
@@ -10804,6 +11031,45 @@ ASUS Lyra MAP-AC2200 · ipq40xx-generic · K1
 - **Gluon-RAMpe-Rezept:** devices/asus-lyra-map-ac2200.sh (gebaut, RAMpe 20261115): `-initramfs-uImage.itb` per SSH `mtd-write -d linux`
 - **Quelle (OpenWrt-Commit):** OpenWrt 9ad3967f140bd6d08796f1ec151b753186b3eb44
 - **Detail-Anleitung:** https://openwrt.org/toh/asus/lyra_map-ac2200#oem_easy_installation
+
+### Familie `sonderweg-asus-lyra-mini-map-ac1300`
+
+1 Gerät(e).
+
+#### asus-lyra-mini-map-ac1300
+
+ASUS Lyra Mini MAP-AC1300 · ipq40xx-generic · K1
+
+- **Weg ab Werk:** SSH in die Stock-Firmware, OpenWrt-initramfs nach /tmp, `mtd-write -d linux -i …`, Neustart, dann UBI-Volume jffs2 löschen und sysupgrade [geprüft]
+- **Schritte (Normalweg):**
+  1. Gerät zurücksetzen, einrichten und in der Hersteller-Oberfläche SSH einschalten [geprüft: Commit 120b70a6]
+  2. OpenWrt-initramfs per scp nach /tmp kopieren [geprüft: Commit 120b70a6]
+  3. Per SSH anmelden, Zugangsdaten wie Weboberfläche [geprüft: Commit 120b70a6]
+  4. `mtd-write -d linux -i initramfs.itb` ausführen [geprüft: Commit 120b70a6]
+  5. Neu starten und warten, bis OpenWrt läuft [geprüft: Commit 120b70a6]
+  6. Gluon-sysupgrade nach /tmp kopieren und als root ohne Passwort anmelden [geprüft: Commit 120b70a6]
+  7. `ubirmvol /dev/ubi0 --name=jffs2` ausführen [geprüft: Commit 120b70a6]
+  8. `sysupgrade -n` mit dem Gluon-Image starten [geprüft: Commit 120b70a6]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** ssh/scp
+- **Adressen:** danach OpenWrt unter 192.168.1.1 [abgeleitet: OpenWrt-Vorgabe]
+- **Programm:** SSH-Client und scp [geprüft: Commit 120b70a6]
+- **Zugang:** SSH vorher in der Hersteller-Oberfläche einschalten, Zugangsdaten wie Weboberfläche [geprüft: Commit 120b70a6]
+- **Datei:** OpenWrt-initramfs, danach Gluon-sysupgrade [geprüft: Commit 120b70a6]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = netztools; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Level: Einzelentscheidung:** SSH + mtd-write
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** Lyra (MAP-AC2200) ist ein anderes Gerät mit eigenem Image [geprüft: Commit 120b70a6]
+- **initramfs-Link:** [25.12.7: initramfs-uImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-asus_map-ac1300-initramfs-uImage.itb)
+- **Factory-/Stock-Image-Link:** kein factory (weder Gluon noch OpenWrt)
+- **Stock-Teile:** -
+- **RAM:** 256 MB
+- **Gluon-RAMpe passt:** möglich: RAMpe-initramfs statt des OpenWrt-initramfs, wie bei der Lyra MAP-AC2200 [abgeleitet]
+- **Quelle (OpenWrt-Commit):** OpenWrt 120b70a6e267a23cc7675703b311a62769abe334
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=120b70a6e267a23cc7675703b311a62769abe334
 
 ### Familie `sonderweg-asus-rt-ax52`
 
@@ -11336,7 +11602,76 @@ Linksys MR8300 · ipq40xx-generic · K2
 
 ### Familie `sonderweg-linksys-mx5300`
 
-1 Gerät(e).
+3 Gerät(e).
+
+#### linksys-mx5500
+
+Linksys MX5500 (Atlas 6 Pro) · qualcommax-ipq50xx · K0
+
+- **Weg ab Werk:** Gluon-factory über die Linksys-Oberfläche ("CA", Connectivity, Manual Upgrade) oder http://192.168.1.1/fwupdate.html; die zweite Partition ist freiwillig [geprüft]
+- **Schritte (Normalweg):**
+  1. Typenschild prüfen: MX5500, nicht MX2000 [geprüft: Commit 398f4a97]
+  2. Gluon-factory-Image bereitlegen [geprüft]
+  3. Rechner mit dem Gerät verbinden, in der Linksys-Oberfläche anmelden (meist http://192.168.1.1) [geprüft: Commit 398f4a97]
+  4. Unten rechts "CA" anklicken, dann "Connectivity" und "Manual Upgrade" öffnen, oder direkt http://192.168.1.1/fwupdate.html [geprüft: Commit 398f4a97]
+  5. factory-Image wählen und das Update starten [geprüft: Commit 398f4a97]
+  6. Warten, bis das Gerät mit Gluon neu gestartet ist [abgeleitet]
+  7. Freiwillig: mit `fw_printenv -n boot_part` die aktive Partition ermitteln und dasselbe factory-Image in die andere schreiben (boot_part 2: kernel, 1: alt_kernel) [geprüft: Commit 398f4a97]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** webui-upload: Gerät 192.168.1.1; alternativ seriell
+- **Adressen:** Gerät meist 192.168.1.1, Seite http://192.168.1.1/fwupdate.html [geprüft: Commit 398f4a97]
+- **Programm:** Browser [geprüft: Commit 398f4a97]
+- **Zugang:** Anmeldung in der Linksys-Oberfläche [geprüft: Commit 398f4a97; Passwort dort nicht genannt]
+- **Datei:** Gluon-factory-Image, für beide Partitionen dasselbe [geprüft: Commit 398f4a97]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** MX2000 (Atlas 6) ist bis auf den 5-GHz-Chip baugleich, hat aber ein eigenes Image [geprüft: Commit 398f4a97]; Gluon baut nur den MX5500 [geprüft: Gluon v2026.1.x]
+- **initramfs-Link:** [25.12.7: initramfs-uImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq50xx/openwrt-25.12.7-qualcommax-ipq50xx-linksys_mx5500-initramfs-uImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq50xx/openwrt-25.12.7-qualcommax-ipq50xx-linksys_mx5500-squashfs-factory.bin)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Rückweg zur Herstellerfirmware:** Herstellerfirmware per `mtd -r -e … -n write` in die nicht aktive Partition [geprüft: Commit 398f4a97]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 398f4a97378e2f645badc1aef3d0e9fd76f6665d
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=398f4a97378e2f645badc1aef3d0e9fd76f6665d
+
+#### linksys-mx4200v1
+
+Linksys MX4200 v1 · qualcommax-ipq807x · K0
+
+- **Weg ab Werk:** Gluon-factory über http://192.168.1.1/ca (Support-Modus), Connectivity; danach laut Commit dasselbe factory per `mtd write` auch in die zweite Partition [geprüft]
+- **Schritte (Normalweg):**
+  1. Typenschild prüfen: MX4200 v1, nicht v2, beide haben eigene Images [geprüft: Commit 46a2490e]
+  2. Gluon-factory-Image bereitlegen [geprüft]
+  3. Rechner mit dem Gerät verbinden und im Browser http://192.168.1.1/ca öffnen, je nach Einrichtung http://10.65.1.1/ca [geprüft: Commit 46a2490e]
+  4. Mit dem Admin-Passwort einloggen [geprüft: Commit 46a2490e]
+  5. Unten den Link "CA" (Support-Modus) und dann "Connectivity" öffnen [geprüft: Commit 46a2490e]
+  6. factory wählen ("Choose file"), "Start" klicken, alle Rückfragen mit "yes" bestätigen [geprüft: Commit 46a2490e]
+  7. Warten, bis das Gerät mit Gluon neu gestartet ist [abgeleitet]
+  8. Mit `fw_printenv -n boot_part` die aktive Partition ermitteln [geprüft: Commit 46a2490e]
+  9. Dual-Partition: dasselbe factory-Image per `mtd write` in die andere Partition schreiben (boot_part 1: alt_kernel, 2: kernel) [geprüft: Commit 46a2490e]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** webui-upload: Gerät 192.168.1.1
+- **Adressen:** Gerät 192.168.1.1, Seite http://192.168.1.1/ca oder http://10.65.1.1/ca [geprüft: Commit 46a2490e]
+- **Programm:** Browser [geprüft: Commit 46a2490e]; für die zweite Partition `fw_printenv` und `mtd write` auf dem Gerät [geprüft: Commit 46a2490e]
+- **Zugang:** Admin-Passwort, die Vorgabe steht auf dem Aufkleber unter dem Gerät [geprüft: Commit 46a2490e]
+- **Datei:** Gluon-factory-Image, für beide Partitionen dasselbe [geprüft: Commit 46a2490e]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** MX4200 v1 und v2 haben je eigenes Image [geprüft: Commit 46a2490e]; Gluon baut nur v1 [geprüft: Gluon v2026.1.x]
+- **initramfs-Link:** [25.12.7: initramfs-uImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq807x/openwrt-25.12.7-qualcommax-ipq807x-linksys_mx4200v1-initramfs-uImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq807x/openwrt-25.12.7-qualcommax-ipq807x-linksys_mx4200v1-squashfs-factory.bin)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt 46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1
 
 #### linksys-mx5300
 
@@ -11470,6 +11805,81 @@ NETGEAR WAX218 · qualcommax-ipq807x · K1
 - **Gluon-RAMpe-Rezept:** devices/netgear-wax218.sh (gebaut, RAMpe 20261115): trägt das Gerät in Gluon ein; `-web-ui-factory.fit` (OpenWrt-ARTIFACT) für die Web-UI
 - **Quelle (OpenWrt-Commit):** OpenWrt 7801161c4bb2413817b3dfd01695050e2da27bf3
 - **Detail-Anleitung:** -
+
+### Familie `sonderweg-netgear-wax610`
+
+2 Gerät(e).
+
+#### netgear-wax610
+
+NETGEAR WAX610 · qualcommax-ipq60xx · K0
+
+- **Weg ab Werk:** Gluon-factory (`.tar`) in der lokalen Netgear-Oberfläche hochladen, danach dort "Boot up Backup Firmware" wählen [geprüft]
+- **Schritte (Normalweg):**
+  1. Gerät über die Netgear-Oberfläche im lokalen Betrieb einrichten (local management mode) [geprüft: Commit a0c1c9df]
+  2. Gluon-factory (`.tar`) bereitlegen [geprüft]
+  3. "Management", dann "Maintenance", "Upgrade", "Firmware Upgrade" öffnen [geprüft: Commit a0c1c9df]
+  4. Bei "Upgrade Options" muss "Local" stehen [geprüft: Commit a0c1c9df]
+  5. "Browse File" anklicken und das Image wählen [geprüft: Commit a0c1c9df]
+  6. Unten auf der Seite "Upgrade" anklicken, NICHT "Upgrade Now" [geprüft: Commit a0c1c9df]
+  7. Das Gerät schreibt das Image und startet wieder mit der Netgear-Firmware [geprüft: Commit a0c1c9df]
+  8. Dieselbe Seite noch einmal öffnen und "Boot up Backup Firmware" wählen, danach startet die neue Firmware [geprüft: Commit a0c1c9df]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Sichtbare Zeichen:** nach dem Upload startet zuerst wieder die Netgear-Firmware, das ist normal [geprüft: Commit a0c1c9df]
+- **Übertragung:** webui-upload
+- **Anschluss:** Netzwerkkabel mit PoE [geprüft: Commit a0c1c9df]
+- **Programm:** Browser [geprüft: Commit a0c1c9df]
+- **Datei:** Gluon-factory (`.tar`, bei OpenWrt ui-factory.tar) [geprüft: Commit a0c1c9df]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein (nur für den seriellen Notweg nötig [abgeleitet])
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = offen; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** WAX610 und WAX610Y haben je eigenes Image [geprüft: Commit a0c1c9df]
+- **initramfs-Link:** [25.12.7: initramfs-uImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq60xx/openwrt-25.12.7-qualcommax-ipq60xx-netgear_wax610-initramfs-uImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-ui-factory.tar](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq60xx/openwrt-25.12.7-qualcommax-ipq60xx-netgear_wax610-squashfs-ui-factory.tar)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Notweg:** [Alternative] seriell: initramfs per TFTP booten, dann sysupgrade [geprüft: Commit a0c1c9df]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt a0c1c9df9746c559bcc855b5dc01c492658d8e73
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=a0c1c9df9746c559bcc855b5dc01c492658d8e73
+
+#### netgear-wax610y
+
+NETGEAR WAX610Y · qualcommax-ipq60xx · K0
+
+- **Gluon führt es als broken:** ja
+- **Weg ab Werk:** Gluon-factory (`.tar`) in der lokalen Netgear-Oberfläche hochladen, danach dort "Boot up Backup Firmware" wählen [geprüft]
+- **Schritte (Normalweg):**
+  1. Gerät über die Netgear-Oberfläche im lokalen Betrieb einrichten (local management mode) [geprüft: Commit a0c1c9df]
+  2. Gluon-factory (`.tar`) bereitlegen [geprüft]
+  3. "Management", dann "Maintenance", "Upgrade", "Firmware Upgrade" öffnen [geprüft: Commit a0c1c9df]
+  4. Bei "Upgrade Options" muss "Local" stehen [geprüft: Commit a0c1c9df]
+  5. "Browse File" anklicken und das Image wählen [geprüft: Commit a0c1c9df]
+  6. Unten auf der Seite "Upgrade" anklicken, NICHT "Upgrade Now" [geprüft: Commit a0c1c9df]
+  7. Das Gerät schreibt das Image und startet wieder mit der Netgear-Firmware [geprüft: Commit a0c1c9df]
+  8. Dieselbe Seite noch einmal öffnen und "Boot up Backup Firmware" wählen, danach startet die neue Firmware [geprüft: Commit a0c1c9df]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Sichtbare Zeichen:** nach dem Upload startet zuerst wieder die Netgear-Firmware, das ist normal [geprüft: Commit a0c1c9df]
+- **Übertragung:** webui-upload
+- **Anschluss:** Netzwerkkabel mit PoE [geprüft: Commit a0c1c9df]
+- **Programm:** Browser [geprüft: Commit a0c1c9df]
+- **Datei:** Gluon-factory (`.tar`, bei OpenWrt ui-factory.tar) [geprüft: Commit a0c1c9df]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein (nur für den seriellen Notweg nötig [abgeleitet])
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = offen; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** -
+- **Typenschild/Verwechslung:** WAX610 und WAX610Y haben je eigenes Image [geprüft: Commit a0c1c9df]
+- **initramfs-Link:** [25.12.7: initramfs-uImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq60xx/openwrt-25.12.7-qualcommax-ipq60xx-netgear_wax610y-initramfs-uImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-ui-factory.tar](https://downloads.openwrt.org/releases/25.12.7/targets/qualcommax/ipq60xx/openwrt-25.12.7-qualcommax-ipq60xx-netgear_wax610y-squashfs-ui-factory.tar)
+- **Stock-Teile:** -
+- **RAM:** 512 MB
+- **Notweg:** [Alternative] seriell: initramfs per TFTP booten, dann sysupgrade [geprüft: Commit a0c1c9df]
+- **Gluon-RAMpe passt:** nein, nicht nötig (factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt a0c1c9df9746c559bcc855b5dc01c492658d8e73
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=a0c1c9df9746c559bcc855b5dc01c492658d8e73
 
 ### Familie `sonderweg-totolink-x5000r`
 
@@ -12262,7 +12672,7 @@ VoCore2 · ramips-mt76x8 · K1d
 
 ### Familie `tplink-eap-ssh`
 
-5 Gerät(e).
+6 Gerät(e).
 
 #### tp-link-eap225-outdoor-v1
 
@@ -12377,6 +12787,37 @@ TP-Link EAP225-Wall v2 · ath79-generic · K0+
 - **Detail-Anleitung:** anleitungen/de/tp-link-eap225-wall-v2.md
 - **Werte für die Anleitung:** stock_getestet = 1.20.0; sicherheit = quelle
 
+#### tp-link-f52-outdoor-v1
+
+TP-Link Festa F52-Outdoor v1 · ath79-generic · K0+
+
+- **Weg ab Werk:** per SSH auf die Stock-Firmware `cliclientd stopcs` ausführen, dann factory in der Weboberfläche hochladen [geprüft]
+- **Schritte (Normalweg):**
+  1. Gerät über PoE versorgen und Rechner per Kabel anschließen [abgeleitet: Commit nennt PoE]
+  2. In der Hersteller-Oberfläche SSH einschalten [geprüft: Commit ed5b7f0f]
+  3. Per SSH anmelden [geprüft: Commit ed5b7f0f]
+  4. `cliclientd stopcs` ausführen [geprüft: Commit ed5b7f0f]
+  5. Gluon-factory in der Weboberfläche als Firmware-Update hochladen [geprüft: Commit ed5b7f0f]
+- **Warnung:** Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Übertragung:** ssh (Kommando) + webui-upload
+- **Anschluss:** Rechner per Kabel, Gerät über PoE versorgen [abgeleitet: Commit nennt PoE]
+- **Programm:** Browser und SSH-Client [geprüft: Commit ed5b7f0f]
+- **Zugang:** SSH in der Hersteller-Oberfläche einschalten, dann `cliclientd stopcs` [geprüft: Commit ed5b7f0f]
+- **Datei:** Gluon-factory, in der Weboberfläche als Firmware-Update hochladen [geprüft: Commit ed5b7f0f]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = netztools; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** SSH-Zugang zur Stock-Firmware
+- **Typenschild/Verwechslung:** gleiche Hardware wie EAP225-Outdoor v3, aber eigene Gerätekennung und eigenes Image [geprüft: Commit ed5b7f0f]
+- **initramfs-Link:** [25.12.7: initramfs-kernel.bin](https://downloads.openwrt.org/releases/25.12.7/targets/ath79/generic/openwrt-25.12.7-ath79-generic-tplink_f52-outdoor-v1-initramfs-kernel.bin)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/ath79/generic/openwrt-25.12.7-ath79-generic-tplink_f52-outdoor-v1-squashfs-factory.bin)
+- **Stock-Teile:** keine
+- **RAM:** 128 MB
+- **Gluon-RAMpe passt:** nicht nötig (Gluon-factory)
+- **Quelle (OpenWrt-Commit):** OpenWrt ed5b7f0f218875d9332274c573e700efa00acc33
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=ed5b7f0f218875d9332274c573e700efa00acc33
+
 #### tp-link-eap613-v1
 
 TP-Link EAP613 v1 · ramips-mt7621 · K0
@@ -12449,7 +12890,41 @@ TP-Link EAP615-Wall v1 · ramips-mt7621 · K0
 
 ### Familie `tplink-tftp-recovery`
 
-9 Gerät(e).
+10 Gerät(e).
+
+#### tp-link-deco-m5-v3
+
+TP-Link Deco M5 v3 · ipq40xx-generic · K1d
+
+- **Weg ab Werk:** TFTP-Recovery des Bootloaders (Reset beim Einschalten mindestens 10 s halten), schreibt das factory-Image [geprüft]
+- **Schritte (Normalweg):**
+  1. Hardware-Version auf dem Typenschild lesen: v3 [abgeleitet]
+  2. Gluon-factory in M5v1_tp_recovery.bin umbenennen und in das TFTP-Verzeichnis legen [geprüft: Commit 30ab457b]
+  3. Rechner fest auf 192.168.0.66, Netzmaske 255.255.255.0 [geprüft: Commit 30ab457b]
+  4. TFTP-Server starten, Firewall am Rechner darf TFTP nicht blocken [abgeleitet]
+  5. Kabel vom Rechner an die LAN-Buchse, das ist die Buchse, die weiter vom Stromanschluss entfernt ist [geprüft: Commit 30ab457b]
+  6. Reset drücken und halten, dann Strom an, mindestens 10 s weiter halten [geprüft: Commit 30ab457b]
+  7. Das Gerät holt die Datei, schreibt sie und startet neu [geprüft: Commit 30ab457b]
+- **Warnung:** Einzelne Geräte haben Flash-Chips, die OpenWrt nicht erkennt [geprüft: Commit 30ab457b]; Gerät bei uns ungetestet, Angaben nur aus dem OpenWrt-Commit
+- **Taste und Zeitpunkt:** Reset drücken und halten, dann Strom an, mindestens 10 s weiter halten [geprüft: Commit 30ab457b]
+- **Übertragung:** tftp-client-am-geraet: Server 192.168.0.66, Gerät 192.168.0.11, Datei M5v1_tp_recovery.bin
+- **Anschluss:** LAN-Buchse, die weiter vom Stromanschluss entfernte [geprüft: Commit 30ab457b]
+- **Adressen:** Rechner feste IP 192.168.0.66, Netzmaske 255.255.255.0; Gerät 192.168.0.11 [geprüft: Commit 30ab457b]
+- **Programm:** TFTP-Server [geprüft: Commit 30ab457b]
+- **Datei:** Gluon-factory, umbenannt in M5v1_tp_recovery.bin; der Commit nennt nur diesen Namen, auch für v3 [geprüft: Commit 30ab457b]
+- **seriell nötig:** nein
+- **Gehäuse öffnen:** nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = netztools; image = -; zwischenfirmware = nein; dhcp = -; gehaeuse_oeffnen = -; l8 = nein
+- **Risiko (normal / bootloader / offen):** normal
+- **Werkzeug/Spezial:** TFTP-Server
+- **Typenschild/Verwechslung:** v1, v2 und v3 haben eigene Images; v3.20 (V320) führt der Commit bei v3 mit [geprüft: Commit 30ab457b]; Gluon baut nur v3 [geprüft: Gluon v2026.1.x]
+- **initramfs-Link:** [25.12.7: initramfs-zImage.itb](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-tplink_deco-m5-v3-initramfs-zImage.itb)
+- **Factory-/Stock-Image-Link:** [25.12.7: squashfs-factory.bin](https://downloads.openwrt.org/releases/25.12.7/targets/ipq40xx/generic/openwrt-25.12.7-ipq40xx-generic-tplink_deco-m5-v3-squashfs-factory.bin)
+- **Stock-Teile:** -
+- **RAM:** 256 MB
+- **Gluon-RAMpe passt:** nein, unnötig: Gluon-Image direkt
+- **Quelle (OpenWrt-Commit):** OpenWrt 30ab457be5dcf693eac234856a9db393fa2be9eb
+- **Detail-Anleitung:** https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=30ab457be5dcf693eac234856a9db393fa2be9eb
 
 #### tp-link-archer-c20-v4
 

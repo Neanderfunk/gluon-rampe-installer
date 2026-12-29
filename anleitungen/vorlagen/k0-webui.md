@@ -35,6 +35,11 @@ Werte aus dem Block "werte" des Geräts (ohne Belegmarken), alle optional
                          „page not found“"
     dauer                z. B. "etwa zwei Minuten" (leer = "einige Minuten")
 
+  Letztes factory-Image (wenn es in neueren Versionen keins mehr gibt; beide
+  Werte zusammen setzen, nur bei datei_art factory)
+    factory_alt_url      Direktlink auf das factory-Image der letzten Version, die eins hat
+    factory_alt_version  diese Version, z. B. 26122313sta
+
   Notfall über TFTP (nur wenn tftp_datei gesetzt)
     tftp_datei           Dateiname, den der Router abholt, z. B. ArcherC7v5_tp_recovery.bin
     tftp_inhalt          was unter diesem Namen liegen muss, z. B. "das factory-Image"
@@ -49,6 +54,7 @@ Werte aus dem Block "werte" des Geräts (ohne Belegmarken), alle optional
 {%- set w = werte -%}
 {%- set b = bilder if bilder is defined else {} -%}
 {%- set art = w.datei_art if w.datei_art else "factory" -%}
+{%- set alt = w.factory_alt_url if art == "factory" else "" -%}
 
 # {{ modell }}: Freifunk-Firmware installieren
 
@@ -67,6 +73,16 @@ des Herstellers hinkäme. Du brauchst nur einen Browser.
 - den Browser **Firefox**; mit anderen Browsern lässt sich die Oberfläche
   dieses Geräts nicht öffnen (siehe Schritt 3)
 {%- endif %}
+{%- if alt %}
+- das **factory**-Image für die Erstinstallation in der Version
+  {{ w.factory_alt_version }}: [Image herunterladen]({{ alt }})
+- für danach das **sysupgrade**-Image der aktuellen Version, im Downloader
+  unter "Upgrade"
+
+Neuere Versionen gibt es für dieses Modell nur noch als sysupgrade-Image.
+Deshalb installierst du zuerst die ältere Version und aktualisierst dann.
+**Lade das sysupgrade-Image nicht in die Oberfläche des Herstellers.**
+{%- else %}
 - die Freifunk-Firmware deiner Community für den {{ modell }}, und zwar das
   {%- if art == "factory" %}
   **factory**-Image für die Erstinstallation, nicht "sysupgrade"
@@ -74,6 +90,7 @@ des Herstellers hinkäme. Du brauchst nur einen Browser.
   **{{ art }}**-Image
   {%- endif %}
   {%- if w.datei_hinweis %} ({{ w.datei_hinweis }}){% endif %}
+{%- endif %}
 
 Auf dem Aufkleber unter dem Gerät stehen Modell und Hardware-Version (bei
 TP-Link etwa "Ver: 5.0", bei anderen "H/W Ver."). Viele Geräte gibt es in
@@ -88,7 +105,11 @@ Aufkleber genau mit "{{ modell }}", bevor du anfängst.
 
 ## Schritte
 
-1. **Datei bereitlegen.** Lade das {{ art }}-Image herunter.
+1. **Datei bereitlegen.**
+   {%- if alt %} Lade das [factory-Image {{ w.factory_alt_version }}]({{ alt }})
+   herunter.
+   {%- else %} Lade das {{ art }}-Image herunter.
+   {%- endif %}
    {%- if w.dateiname %} Benenne es danach in `{{ w.dateiname }}` um, genau
    so. Die Oberfläche lehnt den langen Originalnamen sonst ab. Achtung:
    Windows blendet Dateiendungen gern aus; schalte sie im Explorer unter
@@ -175,6 +196,13 @@ die Adresse der Oberfläche (sie steht meist auf dem Aufkleber unter dem Gerät)
    [Der Browser zeigt "Not Found"](grundlagen/browser-not-found.md).
    {%- if w.rechner_ip %} Stell den Rechner vorher wieder auf "automatisch".{% endif %}
    Wie es weitergeht, beschreibt deine Community.
+{%- if alt %}
+
+8. **Auf die aktuelle Version gehen.** Öffne auf der Einrichtungsseite
+   **Erweiterte Einstellungen** und dort **Firmware aktualisieren**. Wähl
+   das sysupgrade-Image aus und bestätige. Lass den Strom an, bis der Router
+   neu gestartet ist.
+{%- endif %}
 
 ## Woran du erkennst, dass es geklappt hat
 
@@ -207,7 +235,7 @@ von deinem Rechner holen. Dafür brauchst du einen
 TFTP-Server ([TFTP-Server einrichten](grundlagen/tftp-server.md)) und eine
 feste Adresse am Rechner ([Feste IP-Adresse einstellen](grundlagen/feste-ip.md)).
 
-1. Leg {{ w.tftp_inhalt }} unter dem Namen `{{ w.tftp_datei }}` in den
+1. Leg {% if alt %}das [factory-Image {{ w.factory_alt_version }}]({{ alt }}){% else %}{{ w.tftp_inhalt }}{% endif %} unter dem Namen `{{ w.tftp_datei }}` in den
    Ordner des TFTP-Servers. Genau dieser Name, Groß- und Kleinschreibung
    zählt.
 2. Stell deinen Rechner fest auf `{{ w.tftp_server_ip }}`, Netzmaske

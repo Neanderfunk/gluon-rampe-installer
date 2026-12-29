@@ -10,7 +10,7 @@ level_text: Besondere Programme
 risiko: normal
 status: ungeprüft
 grundlagen: [avm-eva, browser-not-found, feste-ip, router-antwortet-nicht]
-daten_stand: 6879b2502
+daten_stand: baf466757
 vorlage_stand: ae4d4370f
 ---
 
