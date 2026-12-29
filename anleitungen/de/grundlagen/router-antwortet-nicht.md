@@ -27,6 +27,26 @@ wieder ein. Hängt ein Switch dazwischen, zieh das Kabel zum Router dort
 ebenso kurz ab. Dann die Seite neu laden. Ohne das geht es oft erst nach
 einigen Minuten von selbst.
 
+## Der Router hängt am Heimnetz statt am Rechner
+
+Steckt der Router mit einer LAN-Buchse an deinem Heimrouter oder an einem
+Switch im Heimnetz, gilt `192.168.1.1` nicht. Die Neanderfunk-Firmware ab
+Version 26122905sta merkt, dass dort schon jemand Adressen vergibt, und holt
+sich selbst eine:
+
+1. Öffne die Oberfläche deines Heimrouters und such die Liste der
+   verbundenen Geräte.
+2. Dort steht der Router als `gluon-setup-XXXX`. Das `XXXX` sind die letzten
+   vier Stellen seiner MAC-Adresse.
+3. Öffne im Browser die IP-Adresse, die daneben steht, mit `http://` davor.
+
+Tust du 20 Minuten lang nichts auf der Seite, startet der Router neu und die
+Einrichtungsseite ist weg. Steckt das Kabel direkt am Rechner, bleibt es bei
+`http://192.168.1.1`.
+
+Mit einer älteren Version gehört der Router beim Einrichten nur an den
+Rechner, nicht ins Heimnetz.
+
 ## Ein Ping beweist nichts
 
 Die alte Regel "erst mal pingen, dann siehst du, ob er da ist" trägt hier
