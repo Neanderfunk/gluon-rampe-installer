@@ -10,7 +10,7 @@ level_text: Besondere Programme
 risiko: bootloader
 status: ungeprüft
 grundlagen: [browser-not-found, feste-ip, router-antwortet-nicht, tftp-server]
-daten_stand: 6879b2502
+daten_stand: 9b3a9b23d
 vorlage_stand: ae4d4370f
 ---
 
