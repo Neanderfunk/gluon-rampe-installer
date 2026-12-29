@@ -10,7 +10,7 @@ level_text: Network-Tools
 risiko: normal
 status: ungeprüft
 grundlagen: [ssh-scp]
-daten_stand: 6879b2502
+daten_stand: baf466757
 vorlage_stand: ae4d4370f
 ---
 

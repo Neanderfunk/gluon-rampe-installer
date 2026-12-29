@@ -10,8 +10,8 @@ level_text: Hochladen, richtige Datei wählen
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, router-antwortet-nicht]
-daten_stand: 6879b2502
-vorlage_stand: ae4d4370f
+daten_stand: baf466757
+vorlage_stand: fd9ddac5c
 ---
 
 # NETGEAR WNDR3700 v4: Freifunk-Firmware installieren

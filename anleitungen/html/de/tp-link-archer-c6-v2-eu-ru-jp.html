@@ -10,12 +10,12 @@
 <meta name="anleitung:familie" content="k0-webui">
 <meta name="anleitung:gluon_broken" content="false">
 <meta name="anleitung:sprache" content="de">
-<meta name="anleitung:level" content="L0.1">
-<meta name="anleitung:level_text" content="Hochladen, richtige Datei wählen">
+<meta name="anleitung:level" content="L1">
+<meta name="anleitung:level_text" content="Zwei Schritte im Browser">
 <meta name="anleitung:risiko" content="normal">
 <meta name="anleitung:grundlagen" content="browser-not-found, feste-ip, router-antwortet-nicht, tftp-server">
-<meta name="anleitung:daten_stand" content="6879b2502">
-<meta name="anleitung:vorlage_stand" content="ae4d4370f">
+<meta name="anleitung:daten_stand" content="baf466757">
+<meta name="anleitung:vorlage_stand" content="fd9ddac5c">
 <link rel="stylesheet" href="../anleitung.css">
 </head>
 <body>
@@ -37,9 +37,14 @@ des Herstellers hinkäme. Du brauchst nur einen Browser.</p>
 <ul>
 <li>das Gerät und sein Netzteil</li>
 <li>einen Rechner mit Netzwerkanschluss und ein Netzwerkkabel</li>
-<li>die Freifunk-Firmware deiner Community für den TP-Link Archer C6 v2 (EU/RU/JP), und zwar das
-<strong>factory</strong>-Image für die Erstinstallation, nicht &quot;sysupgrade&quot;</li>
+<li>das <strong>factory</strong>-Image für die Erstinstallation in der Version
+26122313sta: <a href="https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-archer-c6-v2-eu-ru-jp.bin">Image herunterladen</a></li>
+<li>für danach das <strong>sysupgrade</strong>-Image der aktuellen Version, im Downloader
+unter &quot;Upgrade&quot;</li>
 </ul>
+<p>Neuere Versionen gibt es für dieses Modell nur noch als sysupgrade-Image.
+Deshalb installierst du zuerst die ältere Version und aktualisierst dann.
+<strong>Lade das sysupgrade-Image nicht in die Oberfläche des Herstellers.</strong></p>
 <p>Auf dem Aufkleber unter dem Gerät stehen Modell und Hardware-Version (bei
 TP-Link etwa &quot;Ver: 5.0&quot;, bei anderen &quot;H/W Ver.&quot;). Viele Geräte gibt es in
 mehreren Versionen, und jede braucht ihr eigenes Image. Vergleich den
@@ -57,7 +62,8 @@ Oberfläche, meist auf der Seite für das Firmware-Update.</li>
 <h2>Schritte</h2>
 <ol>
 <li>
-<p><strong>Datei bereitlegen.</strong> Lade das factory-Image herunter.</p>
+<p><strong>Datei bereitlegen.</strong> Lade das <a href="https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-archer-c6-v2-eu-ru-jp.bin">factory-Image 26122313sta</a>
+herunter.</p>
 </li>
 <li>
 <p><strong>Verbinden.</strong> Versorg das Gerät mit Strom und steck das Kabel vom
@@ -97,6 +103,12 @@ nicht</a>; kommt &quot;Not Found&quot;, siehe
 <a href="grundlagen/browser-not-found.html">Der Browser zeigt &quot;Not Found&quot;</a>.
 Wie es weitergeht, beschreibt deine Community.</p>
 </li>
+<li>
+<p><strong>Auf die aktuelle Version gehen.</strong> Öffne auf der Einrichtungsseite
+<strong>Erweiterte Einstellungen</strong> und dort <strong>Firmware aktualisieren</strong>. Wähl
+das sysupgrade-Image aus und bestätige. Lass den Strom an, bis der Router
+neu gestartet ist.</p>
+</li>
 </ol>
 <h2>Woran du erkennst, dass es geklappt hat</h2>
 <ul>
@@ -125,7 +137,7 @@ von deinem Rechner holen. Dafür brauchst du einen
 TFTP-Server (<a href="grundlagen/tftp-server.html">TFTP-Server einrichten</a>) und eine
 feste Adresse am Rechner (<a href="grundlagen/feste-ip.html">Feste IP-Adresse einstellen</a>).</p>
 <ol>
-<li>Leg das factory-Image unter dem Namen <code>ArcherC6v2_tp_recovery.bin</code> in den
+<li>Leg das <a href="https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-archer-c6-v2-eu-ru-jp.bin">factory-Image 26122313sta</a> unter dem Namen <code>ArcherC6v2_tp_recovery.bin</code> in den
 Ordner des TFTP-Servers. Genau dieser Name, Groß- und Kleinschreibung
 zählt.</li>
 <li>Stell deinen Rechner fest auf <code>192.168.0.66</code>, Netzmaske

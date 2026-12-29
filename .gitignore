@@ -3,3 +3,4 @@
 /test/work/
 *.log
 /.site-build/
+__pycache__/
