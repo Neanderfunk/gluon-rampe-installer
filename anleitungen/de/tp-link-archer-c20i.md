@@ -10,8 +10,8 @@ level_text: Zwei Schritte im Browser
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, feste-ip, router-antwortet-nicht, tftp-server]
-daten_stand: 9b3a9b23d
-vorlage_stand: ae4d4370f
+daten_stand: baf466757
+vorlage_stand: fd9ddac5c
 ---
 
 # TP-Link Archer C20i: Freifunk-Firmware installieren

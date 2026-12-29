@@ -10,8 +10,8 @@ level_text: Feste Adresse am Rechner
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, feste-ip, router-antwortet-nicht]
-daten_stand: 9b3a9b23d
-vorlage_stand: ae4d4370f
+daten_stand: baf466757
+vorlage_stand: fd9ddac5c
 ---
 
 # Zyxel NWA90AX Pro: Freifunk-Firmware installieren

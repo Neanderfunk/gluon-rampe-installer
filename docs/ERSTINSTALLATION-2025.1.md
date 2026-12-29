@@ -158,8 +158,8 @@ Gluon-RAMpe passt "ja": `ocedo-koala`, `ocedo-raccoon`, `mikrotik-routerboard-95
 | Level | Geräte |
 |---|---:|
 | L0 | 12 |
-| L0.1 | 82 |
-| L1 | 24 |
+| L0.1 | 80 |
+| L1 | 26 |
 | L2 | 1 |
 | L3 | 40 |
 | L4 | 92 |
@@ -294,7 +294,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-archer-c5-v1](#tp-link-archer-c5-v1) | TP-Link Archer C5 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c5-v1.md) |
 | [tp-link-archer-c58-v1](#tp-link-archer-c58-v1) | TP-Link Archer C58 v1 (broken) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c58-v1.md) |
 | [tp-link-archer-c59-v1](#tp-link-archer-c59-v1) | TP-Link Archer C59 v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c59-v1.md) |
-| [tp-link-archer-c6-v2-eu-ru-jp](#tp-link-archer-c6-v2-eu-ru-jp) | TP-Link Archer C6 v2 (EU/RU/JP) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md) |
+| [tp-link-archer-c6-v2-eu-ru-jp](#tp-link-archer-c6-v2-eu-ru-jp) | TP-Link Archer C6 v2 (EU/RU/JP) | ath79-generic | K0 | L1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md) |
 | [tp-link-archer-c60-v1](#tp-link-archer-c60-v1) | TP-Link Archer C60 v1 | ath79-generic | K2 | offen | normal | [`sonderweg-tp-link-archer-c60-v1`](#familie-sonderweg-tp-link-archer-c60-v1) | webui-upload | nein | nein | teilweise | ja |  |
 | [tp-link-archer-c7-v2](#tp-link-archer-c7-v2) | TP-Link Archer C7 v2 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c7-v2.md) |
 | [tp-link-archer-c7-v4](#tp-link-archer-c7-v4) | TP-Link Archer C7 v4 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-archer-c7-v4.md) |
@@ -323,7 +323,7 @@ Sortiert nach Target, dann Gluon-Name. Der Gluon-Name führt zu den Einzelheiten
 | [tp-link-tl-wr2543n-nd](#tp-link-tl-wr2543n-nd) | TP-Link TL-WR2543N/ND v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr2543n-nd.md) |
 | [tp-link-tl-wr810n-v1](#tp-link-tl-wr810n-v1) | TP-Link TL-WR810N v1 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr810n-v1.md) |
 | [tp-link-tl-wr842n-v3](#tp-link-tl-wr842n-v3) | TP-Link TL-WR842N v3 | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr842n-v3.md) |
-| [tp-link-tl-wr902ac-v1](#tp-link-tl-wr902ac-v1) | TP-Link TL-WR902AC v1 (broken) | ath79-generic | K0 | L0.1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr902ac-v1.md) |
+| [tp-link-tl-wr902ac-v1](#tp-link-tl-wr902ac-v1) | TP-Link TL-WR902AC v1 (broken) | ath79-generic | K0 | L1 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-tl-wr902ac-v1.md) |
 | [tp-link-wbs210-v1](#tp-link-wbs210-v1) | TP-Link WBS210 v1 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs210-v1.md) |
 | [tp-link-wbs210-v2](#tp-link-wbs210-v2) | TP-Link WBS210 v2 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs210-v2.md) |
 | [tp-link-wbs510-v1](#tp-link-wbs510-v1) | TP-Link WBS510 v1 | ath79-generic | K0 | L3 | normal | [`k0-webui`](#familie-k0-webui) | webui-upload | nein | nein | nein |  | [Anleitung](../anleitungen/de/tp-link-wbs510-v1.md) |
@@ -6045,12 +6045,13 @@ TP-Link Archer C6 v2 (EU/RU/JP) · ath79-generic · K0
   4. Rechner mit dem Router verbinden und die Herstelleroberfläche im Browser öffnen [geprüft]
   5. factory-Image über die Firmware-Upgrade-Seite hochladen [geprüft]
   6. Warten, bis der Router mit Gluon neu gestartet ist [abgeleitet]
+- **Warnung:** Ab Gluon 2026.1 gibt es kein factory-Image mehr: erst das factory-Image der Version 26122313sta (Gluon 2025.1) einspielen, dann das sysupgrade-Image der aktuellen Version [geprüft: Images auf dem Firmware-Server; am Gerät nicht erprobt]
 - **Übertragung:** webui-upload (Stock-Web-UI); alternativ tftp-client-am-geraet: Server 192.168.0.66, Datei ArcherC6v2_tp_recovery.bin
 - **Programm:** Browser [geprüft]
 - **Datei:** Gluon-factory-Image (nur EU/RU/JP-Variante) [geprüft]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = ja; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
 - **Werkzeug/Spezial:** -
 - **Typenschild/Verwechslung:** nur Archer C6 v2 (und Archer A6 v2) der Regionen EU, RU, JP; die US-/TW-Variante hat andere GPIOs/Flash-Layout und ein eigenes Image (ARCHER-C6-V2-US), das Gluon nicht baut: Region auf dem Typenschild prüfen [geprüft: tplink-safeloader ARCHER-C6-V2 / -US, Commit d03aae1a; Gluon targets/ath79-generic]
@@ -6063,7 +6064,7 @@ TP-Link Archer C6 v2 (EU/RU/JP) · ath79-generic · K0
 - **Gluon-RAMpe passt:** nicht nötig (Gluon-factory)
 - **Quelle (OpenWrt-Commit):** d03aae1a09fce5a5d5747855bc07ee1f54388e03 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/tp-link-archer-c6-v2-eu-ru-jp.md
-- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; tftp_datei = ArcherC6v2_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; tftp_dauer = etwa 150 Sekunden; sicherheit = abgeleitet; sicherheit_hinweis = Am ehesten klappt es mit der TP-Link-Firmware 1.3.3 oder 1.3.7.
+- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; tftp_datei = ArcherC6v2_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; tftp_dauer = etwa 150 Sekunden; sicherheit = abgeleitet; sicherheit_hinweis = Am ehesten klappt es mit der TP-Link-Firmware 1.3.3 oder 1.3.7.; factory_alt_version = 26122313sta; factory_alt_url = https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-archer-c6-v2-eu-ru-jp.bin
 
 #### tp-link-archer-c7-v2
 
@@ -6837,12 +6838,13 @@ TP-Link TL-WR902AC v1 (broken) · ath79-generic · K0
   4. Rechner mit dem Router verbinden und die Herstelleroberfläche im Browser öffnen [geprüft]
   5. update.bin über die Firmware-Upgrade-Seite hochladen [geprüft]
   6. Warten, bis der Router mit Gluon neu gestartet ist [abgeleitet]
+- **Warnung:** Ab Gluon 2026.1 gibt es kein factory-Image mehr: erst das factory-Image der Version 26122313sta (Gluon 2025.1) einspielen, dann das sysupgrade-Image der aktuellen Version [geprüft: Images auf dem Firmware-Server; am Gerät nicht erprobt]
 - **Übertragung:** webui-upload (Stock-Web-UI); alternativ tftp-client-am-geraet: Server 192.168.0.66, Datei wr902acv1_un_tp_recovery.bin
 - **Programm:** Browser [geprüft]
 - **Datei:** Gluon-factory-Image, vor dem Hochladen in update.bin umbenennen [geprüft: Wiki toh:tp-link:tl-wr902ac_v1]
 - **seriell nötig:** nein
 - **Gehäuse öffnen:** nein
-- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = nein; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
+- **Level-Merkmale (scripts/level.py):** werkzeug = browser; image = factory; zwischenfirmware = ja; dhcp = ja; gehaeuse_oeffnen = -; l8 = nein
 - **Risiko (normal / bootloader / offen):** normal
 - **Werkzeug/Spezial:** -
 - **Typenschild/Verwechslung:** Gehäuse fast gleich wie TL-MR3020, anderes Gerät [geprüft: Commit 60de1fdb]; Supportliste nur EU und US [geprüft: tplink-safeloader TL-WR902AC-V1]
@@ -6855,7 +6857,7 @@ TP-Link TL-WR902AC v1 (broken) · ath79-generic · K0
 - **Gluon-RAMpe passt:** nicht nötig (Gluon-factory)
 - **Quelle (OpenWrt-Commit):** 60de1fdbb4492b5270edf49d634979c0cfd1e743 [geprüft]
 - **Detail-Anleitung:** anleitungen/de/tp-link-tl-wr902ac-v1.md
-- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; dateiname = update.bin; tftp_datei = wr902acv1_un_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; sicherheit = quelle
+- **Werte für die Anleitung:** zertifikat = False; tls_alt = False; dateiname = update.bin; tftp_datei = wr902acv1_un_tp_recovery.bin; tftp_inhalt = das factory-Image; tftp_server_ip = 192.168.0.66; tftp_taste = bis die WPS-LED leuchtet; sicherheit = quelle; factory_alt_version = 26122313sta; factory_alt_url = https://firmware.neanderfunk.de/firmware/stable.2025.1.3-26122313sta/ffnef-multi/factory/gluon-ffnef-26122313sta-tp-link-tl-wr902ac-v1.bin
 
 #### tp-link-wbs210-v1
 

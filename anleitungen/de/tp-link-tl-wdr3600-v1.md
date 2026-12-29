@@ -12,8 +12,8 @@ status: erprobt
 erprobt_am: 2026-10-16
 erprobt_mit: Gluon 2025.1 (26100702bro) per TFTP mit dem factory-Image; über die TP-Link-Oberfläche 3.14.3 Build 150518 mit Gluon 2023.2.6 (factory, Originalname)
 grundlagen: [browser-not-found, feste-ip, router-antwortet-nicht, tftp-server]
-daten_stand: 9b3a9b23d
-vorlage_stand: ae4d4370f
+daten_stand: baf466757
+vorlage_stand: fd9ddac5c
 ---
 
 # TP-Link TL-WDR3600 v1: Freifunk-Firmware installieren

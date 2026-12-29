@@ -10,8 +10,8 @@ level_text: Hochladen, richtige Datei wählen
 risiko: normal
 status: ungeprüft
 grundlagen: [browser-not-found, feste-ip, router-antwortet-nicht, tftp-server]
-daten_stand: 9b3a9b23d
-vorlage_stand: ae4d4370f
+daten_stand: baf466757
+vorlage_stand: fd9ddac5c
 ---
 
 # TP-Link TL-WDR3500 v1: Freifunk-Firmware installieren
